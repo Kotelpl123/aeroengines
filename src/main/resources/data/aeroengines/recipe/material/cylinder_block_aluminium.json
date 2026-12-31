@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cylinder_block",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "Y": {
+      "item": "aeroengines:cylinder"
+    }
+  },
+  "pattern": [
+    "YYY",
+    "1A1",
+    "111"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:cylinder_block",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

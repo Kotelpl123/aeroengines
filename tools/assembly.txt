@@ -1,0 +1,500 @@
+# How each engine is put together on the assembly bench, in the order of the real one.
+#
+# engine
+#   parts of the model that appear (the first gives the step its name)   item   places[xitems in each]   fasteners in each place   [what goes in before the part]   [oil]
+#
+# Fasteners: screw (screwdriver), bolt (spanner), stud (a nut to a set torque: torque wrench), thread (the part itself is
+# screwed in with a spanner). A place may be several units of the model, but never less than one.
+#
+# gen_data.py makes the recipes from this file; ModelGen checks that every part of each model is here once and finds
+# where the fasteners go.
+
+boxer_engine
+  crankshaft             crankshaft          1      -                      oil
+  camshaft               camshaft            1      -                      oil
+  crankcase              crankcase           1      bolt*8    gasket
+  piston                 engine_piston       4      stud*2    piston_ring  oil
+  cylinder               cylinder            4      stud*4    gasket
+  valves                 valve_gear          4      screw*2
+  sump                   oil_sump            1      bolt*6    gasket
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  fuel_pump              engine_pump         1      bolt*2
+  magneto                magneto             2      bolt*2
+  carburetor             carburetor          1      bolt*4    gasket
+  exhaust                exhaust_pipe        2      bolt*2    gasket
+  plug                   spark_plug          8      thread*1
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+inline_engine
+  crankshaft             crankshaft          1      -                      oil
+  camshaft               camshaft            1      -                      oil
+  crankcase              crankcase           1      bolt*8    gasket
+  piston                 engine_piston       4      stud*2    piston_ring  oil
+  cylinder               cylinder            4      stud*4    gasket
+  valves                 valve_gear          4      screw*2
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  magneto                magneto             2      bolt*2
+  intake                 intake_pipe         4      bolt*2
+  carburetor             carburetor          1      bolt*4    gasket
+  exhaust+collector      exhaust_pipe        4      bolt*1    gasket
+  plug                   spark_plug          8      thread*1
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1      screw*3
+  cowl                   cowl_panel          1      screw*4
+  mount                  engine_mount        1      bolt*4
+
+wankel_engine
+  crankshaft             crankshaft          1      -                      oil
+  rotor                  wankel_rotor        1      -         piston_ring  oil
+  housing                rotor_housing       3      stud*3    gasket
+  gear                   reduction_gear      1      bolt*8    gasket       oil
+  plug                   spark_plug          2      thread*1
+  carburetor             carburetor          1      bolt*4    gasket
+  exhaust                exhaust_pipe        1      bolt*4    gasket
+  oil_pump               engine_pump         1      bolt*2
+  coolant_pump           engine_pump         1      bolt*2
+  starter                electric_starter    1      bolt*2
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+rotary_engine
+  crankshaft             crankshaft          1      -                      oil
+  piston                 engine_piston       9      stud*1    piston_ring  oil
+  camshaft               camshaft            1      -                      oil
+  crankcase              crankcase           1      bolt*9    gasket
+  cylinder               cylinder            9      stud*2    gasket
+  valves                 valve_gear          9      screw*1
+  intake                 intake_pipe         9      bolt*1
+  plug                   spark_plug          9      thread*1
+  mount                  engine_mount        1      bolt*6
+  oil_pump               engine_pump         1      bolt*2
+  magneto                magneto             1      bolt*2
+  carburetor             carburetor          1      bolt*4    gasket
+  piping                 pipe_set            1      screw*3
+
+radial_engine
+  crankshaft             crankshaft          1      -                      oil
+  piston                 engine_piston       9      stud*1    piston_ring  oil
+  crankcase              crankcase           1      bolt*9    gasket
+  camshaft               camshaft            1      -                      oil
+  nose                   reduction_gear      1      bolt*8    gasket       oil
+  cylinder               cylinder            9      stud*3    gasket
+  valves                 valve_gear          9      screw*1
+  supercharger           supercharger        1      bolt*8    gasket       oil
+  intake                 intake_pipe         9      bolt*1
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  magneto                magneto             2      bolt*2
+  carburetor             carburetor          1      bolt*4    gasket
+  exhaust+collector      exhaust_pipe        9      bolt*1
+  plug                   spark_plug          9x2    thread*1
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1x2    screw*3
+  mount                  engine_mount        1      bolt*6
+
+large_radial_engine
+  crankshaft             crankshaft          1x2    -                      oil
+  piston                 engine_piston       28     stud*1    piston_ring  oil
+  camshaft               camshaft            2      -                      oil
+  crankcase              crankcase           1x4    bolt*12   gasket
+  nose                   reduction_gear      1      bolt*8    gasket       oil
+  cylinder               cylinder            28     stud*1    gasket
+  valves                 valve_gear          28     -
+  supercharger           supercharger        1      bolt*8    gasket       oil
+  intake                 intake_pipe         7x2    bolt*1
+  oil_pump               engine_pump         2      bolt*2
+  fuel_pump              engine_pump         2      bolt*2
+  magneto                magneto             7      bolt*1
+  carburetor             carburetor          1      bolt*4    gasket
+  exhaust                exhaust_pipe        14     bolt*1
+  collector              exhaust_pipe        7      bolt*1
+  plug                   spark_plug          28x2   thread*1
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1x4    screw*3
+  mount                  engine_mount        1      bolt*8
+
+v12_engine
+  crankshaft             crankshaft          1x2    -                      oil
+  crankcase              crankcase           1      bolt*12   gasket
+  piston                 engine_piston       12     stud*1    piston_ring  oil
+  bank                   cylinder_block      2      stud*6    gasket
+  camshaft               camshaft            2      bolt*2                 oil
+  head                   cylinder_head       2      stud*6    gasket
+  gear                   reduction_gear      1      bolt*8    gasket       oil
+  supercharger           supercharger        1      bolt*8    gasket       oil
+  aftercooler            cooler              1      bolt*4
+  intake_trunk           intake_pipe         1x2    bolt*4
+  intake                 intake_pipe         6      bolt*1
+  carburetor             carburetor          1      bolt*4    gasket
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  coolant_pump           engine_pump         1      bolt*2
+  magneto                magneto             2      bolt*2
+  exhaust                exhaust_pipe        12     bolt*1
+  plug                   spark_plug          12x2   thread*1
+  starter                electric_starter    1      bolt*2
+  cooling                pipe_set            2      bolt*2
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+diesel_engine
+  liner                  cylinder            6      -         gasket
+  piston                 engine_piston       12     stud*1    piston_ring  oil
+  crankshaft             crankshaft          2x2    -                      oil
+  block                  cylinder_block      1x3    stud*12   gasket
+  gear                   reduction_gear      1      bolt*8    gasket       oil
+  blower                 supercharger        1      bolt*8    gasket       oil
+  injector_rod           camshaft            1x2    -                      oil
+  injector               fuel_injector       12     thread*1
+  fuel_pump              engine_pump         1      bolt*2
+  oil_pump               engine_pump         1      bolt*2
+  coolant_pump           engine_pump         1      bolt*2
+  exhaust+collector      exhaust_pipe        12     bolt*1
+  cooling                pipe_set            1      bolt*2
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+electric_engine
+  rotor                  engine_shaft        1      -                      oil
+  bearing                bearing             2      -                      oil
+  coil+stator            stator_coil         6      screw*1
+  magnets                magnet_rotor        2      stud*2
+  housing                engine_casing       1      bolt*8    gasket
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+turboprop_engine
+  shaft                  engine_shaft        2      -                      oil
+  bearing                bearing             2      -                      oil
+  compressor             compressor_disc     4      stud*1
+  liner                  combustion_chamber  1      bolt*4
+  turbine                turbine_disc        2      stud*2
+  casing                 engine_casing       1      bolt*8    gasket
+  combustor              engine_casing       1      bolt*8    gasket
+  injector+injector_ring fuel_injector       14     thread*1
+  igniter                igniter             2      thread*1
+  gear                   reduction_gear      1      bolt*8    gasket       oil
+  exhaust                exhaust_pipe        1x2    bolt*4    gasket
+  intake                 air_intake          1      bolt*6
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  starter                electric_starter    1      bolt*2
+  piping                 pipe_set            1      screw*3
+
+turboshaft_engine
+  shaft                  engine_shaft        2      -                      oil
+  bearing                bearing             2      -                      oil
+  compressor             compressor_disc     6      stud*1
+  liner                  combustion_chamber  1      bolt*4
+  turbine                turbine_disc        4      stud*1
+  casing                 engine_casing       1      bolt*8    gasket
+  combustor              engine_casing       1      bolt*8    gasket
+  injector+injector_ring fuel_injector       12     thread*1
+  turbine_case           engine_casing       1      bolt*8    gasket
+  intake                 air_intake          1      bolt*6
+  exhaust                exhaust_pipe        1x2    bolt*4    gasket
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  starter                electric_starter    1      bolt*2
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+
+turbojet_engine
+  shaft                  engine_shaft        1      -                      oil
+  bearing                bearing             2      -                      oil
+  compressor             compressor_disc     9      stud*1
+  liner                  combustion_chamber  1x2    bolt*4
+  turbine                turbine_disc        2      stud*2
+  casing                 engine_casing       1      bolt*8    gasket
+  combustor              engine_casing       1      bolt*8    gasket
+  injector+injector_ring fuel_injector       12     thread*1
+  igniter                igniter             1      thread*1
+  turbine_case           engine_casing       1      bolt*8    gasket
+  intake                 air_intake          1      bolt*6
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  starter                electric_starter    1      bolt*2
+  afterburner            afterburner         1      bolt*8    gasket
+  nozzle                 jet_nozzle          1      bolt*8
+  piping                 pipe_set            1      screw*3
+
+fighter_turbofan_engine
+  shaft                  engine_shaft        3      -                      oil
+  bearing                bearing             3      -                      oil
+  compressor             compressor_disc     8      stud*1
+  liner                  combustion_chamber  1x4    bolt*4
+  injector               fuel_injector       16     thread*1
+  turbine                turbine_disc        2      stud*2
+  fan_blade              fan_blade           24     -
+  casing                 engine_casing       1x3    bolt*8    gasket
+  bypass                 engine_casing       1x3    bolt*8    gasket
+  intake                 air_intake          1x2    bolt*6
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1x2    bolt*2
+  starter                electric_starter    1      bolt*2
+  controller             engine_computer     1x2    screw*4
+  afterburner            afterburner         1x3    bolt*8    gasket
+  nozzle                 jet_nozzle          1x3    bolt*8
+  actuator               hydraulic_actuator  6      bolt*1
+  piping                 pipe_set            1x2    screw*3
+
+turbofan_engine
+  shaft                  engine_shaft        2      -                      oil
+  bearing                bearing             3      -                      oil
+  compressor             compressor_disc     12     stud*1
+  liner                  combustion_chamber  1x2    bolt*4
+  turbine                turbine_disc        5      stud*1
+  core_case              engine_casing       1x2    bolt*8    gasket
+  injector               fuel_injector       20     thread*1
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1      bolt*2
+  fuel_pump              engine_pump         1      bolt*2
+  starter                electric_starter    1      bolt*2
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+  casing                 engine_casing       1      bolt*8    gasket
+  fan_blade              fan_blade           38     -
+  spinner                nose_cone           1      screw*6
+  fan_case               engine_casing       1      bolt*8    gasket
+  nozzle                 jet_nozzle          1      bolt*8
+  pylon                  engine_mount        1      bolt*8
+  cowl                   cowl_panel          1x4    screw*8
+  intake                 air_intake          1      bolt*6
+
+large_turbofan_engine
+  shaft                  engine_shaft        2x2    -                      oil
+  bearing                bearing             3      -                      oil
+  compressor             compressor_disc     13     stud*1
+  liner                  combustion_chamber  1x4    bolt*4
+  turbine                turbine_disc        8      stud*1
+  core_case              engine_casing       1x4    bolt*8    gasket
+  injector               fuel_injector       20     thread*1
+  accessory_case         accessory_case      1      bolt*6    gasket       oil
+  oil_pump               engine_pump         1x2    bolt*2
+  fuel_pump              engine_pump         1x2    bolt*2
+  starter                electric_starter    1x2    bolt*2
+  controller             engine_computer     1x2    screw*4
+  piping                 pipe_set            1x4    screw*3
+  casing                 engine_casing       1x4    bolt*8    gasket
+  fan_blade              fan_blade           22     -
+  spinner                nose_cone           1      screw*6
+  fan_case               engine_casing       1x4    bolt*8    gasket
+  nozzle                 jet_nozzle          1x2    bolt*8
+  pylon                  engine_mount        1x2    bolt*8
+  cowl                   cowl_panel          1x12   screw*8
+  intake                 air_intake          1x3    bolt*6
+
+pulsejet_engine
+  chamber                combustion_chamber  1x2    bolt*4
+  shutter+grid           reed_valve          12     screw*1
+  injector               fuel_injector       1x3    thread*1
+  plug                   spark_plug          1      thread*1
+  intake                 air_intake          1      bolt*6
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+ramjet_engine
+  body                   nose_cone           1      screw*6
+  fuel_pump              engine_pump         1      bolt*2
+  injector               fuel_injector       6      thread*1
+  flame_holder           flame_holder        5      bolt*1
+  liner                  combustion_chamber  1x2    bolt*4
+  casing                 cowl_panel          1x6    screw*8
+  intake                 air_intake          1      bolt*6
+  nozzle                 jet_nozzle          1      bolt*8
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+solid_rocket_engine
+  case                   motor_case          1      -
+  igniter                igniter             1      thread*1
+  nozzle                 rocket_nozzle       1      stud*8    gasket
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+small_rocket_engine
+  injector               injector_plate      1      -
+  chamber                combustion_chamber  1      stud*8    gasket
+  nozzle                 rocket_nozzle       1      stud*8    gasket
+  igniter                igniter             1      thread*1
+  frame                  engine_mount        1      bolt*8
+  pump                   turbopump           2      bolt*4    gasket       oil
+  feed                   pipe_set            1      bolt*6    gasket
+  gimbal                 gimbal              1      stud*4                 oil
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+
+large_rocket_engine
+  injector               injector_plate      1      -
+  chamber                combustion_chamber  1x2    stud*8    gasket
+  nozzle                 rocket_nozzle       1x3    stud*8    gasket
+  gimbal                 gimbal              1      stud*4                 oil
+  pump                   turbopump           1      bolt*4    gasket       oil
+  gas_generator          gas_generator       1      bolt*4    gasket
+  feed                   pipe_set            1x2    bolt*6    gasket
+  exhaust                exhaust_pipe        1x2    bolt*4    gasket
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+  actuator               hydraulic_actuator  2      bolt*2
+
+heavy_rocket_engine
+  injector               injector_plate      1x3    -
+  chamber                combustion_chamber  1x6    stud*8    gasket
+  nozzle                 rocket_nozzle       1x8    stud*8    gasket
+  gimbal                 gimbal              1x2    stud*4                 oil
+  pump                   turbopump           1x3    bolt*4    gasket       oil
+  gas_generator          gas_generator       1x2    bolt*4    gasket
+  feed                   pipe_set            2x2    bolt*4    gasket
+  valve                  propellant_valve    2x2    bolt*2    gasket
+  manifold               exhaust_pipe        1x8    bolt*6    gasket
+  exhaust                exhaust_pipe        1x2    bolt*4    gasket
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1x2    screw*3
+  skirt                  rocket_nozzle       6      bolt*8    gasket
+  actuator               hydraulic_actuator  2x2    bolt*2
+
+hydrogen_rocket_engine
+  injector               injector_plate      1      -
+  chamber                combustion_chamber  1      stud*8    gasket
+  nozzle                 rocket_nozzle       1x3    stud*8    gasket
+  gimbal                 gimbal              1      stud*4                 oil
+  pump                   turbopump           2      bolt*4    gasket       oil
+  feed                   pipe_set            1x2    bolt*6    gasket
+  valve                  propellant_valve    1x3    bolt*2    gasket
+  controller             engine_computer     1      screw*4
+  piping                 pipe_set            1      screw*3
+  actuator               hydraulic_actuator  2      bolt*2
+
+large_hydrogen_rocket_engine
+  injector               injector_plate      1x2    -
+  chamber                combustion_chamber  1x3    stud*8    gasket
+  nozzle                 rocket_nozzle       1x8    stud*8    gasket
+  preburner              gas_generator       2      bolt*4    gasket
+  pump                   turbopump           4      bolt*4    gasket       oil
+  gimbal                 gimbal              1      stud*4                 oil
+  feed                   pipe_set            1x4    bolt*6    gasket
+  valve                  propellant_valve    1x5    bolt*2    gasket
+  controller             engine_computer     1x2    screw*4
+  piping                 pipe_set            1x2    screw*3
+  actuator               hydraulic_actuator  2      bolt*2
+
+ion_engine
+  body                   engine_casing       1      -
+  coil                   stator_coil         12     screw*1
+  channel                discharge_channel   3      screw*3
+  cathode                cathode             1      screw*2
+  controller             engine_computer     1x2    screw*4
+  piping                 pipe_set            1x2    screw*3
+  mount                  engine_mount        1      bolt*8
+
+# ---- gearboxes ----
+
+manual_gearbox
+  layshaft               gear_shaft          1      -                      oil
+  mainshaft              gear_shaft          1      -                      oil
+  gears                  gear_set            6      -                      oil
+  synchro                synchroniser        3      -                      oil
+  fork                   shift_fork          3      bolt*1
+  gearcase               gearbox_case        1      bolt*8    gasket
+  tail                   gearbox_case        1      bolt*8    gasket
+  bell                   gearbox_case        1      bolt*8
+  clutch                 clutch_disc         1      -
+  flywheel               flywheel            1      stud*6
+  coupling               shaft_coupling      2      stud*4
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+sequential_gearbox
+  layshaft               gear_shaft          1      -                      oil
+  mainshaft              gear_shaft          1      -                      oil
+  gears                  gear_set            7      -                      oil
+  dog                    dog_ring            3      -                      oil
+  fork                   shift_fork          3      -
+  barrel                 selector_barrel     1      -                      oil
+  gearcase               gearbox_case        1      stud*8    gasket
+  cover                  gearbox_case        1      stud*10   gasket
+  ratchet                hydraulic_actuator  1      bolt*3
+  bell                   gearbox_case        1      stud*8
+  clutch                 clutch_disc         1      -
+  flywheel               flywheel            1      stud*6
+  coupling               shaft_coupling      2      stud*4
+  oil_pump               engine_pump         1      bolt*3    gasket
+  piping                 pipe_set            1      screw*3
+
+automatic_gearbox
+  mainshaft              gear_shaft          1      -                      oil
+  planets                planetary_set       3      -                      oil
+  clutch                 clutch_disc         5x2    -                      oil
+  gearcase               gearbox_case        1      bolt*10   gasket
+  oil_pump               engine_pump         1      bolt*6    gasket
+  converter              torque_converter    1      -                      oil
+  bell                   gearbox_case        1      bolt*8
+  tail                   gearbox_case        1      bolt*8    gasket
+  coupling               shaft_coupling      2      stud*4
+  valve_body             valve_body          1      bolt*8    gasket
+  control_unit           engine_computer     1      screw*4
+  sump                   oil_sump            1      bolt*10   gasket
+  park_lever             shift_fork          1      bolt*1
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4
+
+cvt_gearbox
+  mainshaft              gear_shaft          2      -                      oil
+  variator               variator            2      -                      oil
+  belt                   push_belt           1      -                      oil
+  gears                  gear_set            2      -                      oil
+  planets                planetary_set       1      -                      oil
+  gearcase               gearbox_case        1      bolt*8    gasket
+  cover                  gearbox_case        1      bolt*10   gasket
+  oil_pump               engine_pump         1      bolt*6    gasket
+  converter              torque_converter    1      -                      oil
+  bell                   gearbox_case        1      bolt*8
+  coupling               shaft_coupling      2      stud*4
+  valve_body             valve_body          1      bolt*6    gasket
+  sump                   oil_sump            1      bolt*8    gasket
+  cooler                 cooler              1      bolt*4    gasket
+  piping                 pipe_set            1      screw*3
+
+planetary_gearbox
+  mainshaft              gear_shaft          2      -                      oil
+  planets                planetary_set       2      -                      oil
+  gearcase               gearbox_case        1      stud*12   gasket
+  cover                  gearbox_case        1      stud*12   gasket
+  front_bearing          bearing             1      stud*8    gasket       oil
+  coupling               shaft_coupling      2      stud*4
+  governor               engine_pump         1      stud*4    gasket
+  oil_pump               engine_pump         1      bolt*4    gasket       oil
+  piping                 pipe_set            1      screw*3
+
+bevel_gearbox
+  mainshaft              gear_shaft          2      -                      oil
+  bevels                 bevel_gears         1      -                      oil
+  gearcase               gearbox_case        1      stud*6    gasket
+  quill                  bearing             2      stud*6    gasket       oil
+  coupling               shaft_coupling      2      stud*4
+  mount                  engine_mount        1      bolt*2
+  piping                 pipe_set            1      screw*1
+
+rotor_gearbox
+  mainshaft              gear_shaft          2      -                      oil
+  bevels                 bevel_gears         1      -                      oil
+  planets                planetary_set       1      -                      oil
+  gearcase               gearbox_case        1      stud*10   gasket
+  quill                  bearing             2      stud*6    gasket       oil
+  top                    gearbox_case        1      stud*12   gasket
+  coupling               shaft_coupling      3      stud*4
+  oil_pump               engine_pump         1      bolt*4    gasket       oil
+  filter                 oil_sump            1      bolt*3    gasket
+  piping                 pipe_set            1      screw*3
+  mount                  engine_mount        1      bolt*4

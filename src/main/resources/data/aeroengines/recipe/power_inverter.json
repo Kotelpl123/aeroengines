@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "CEC",
+    "RPR",
+    "1B1"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:power_inverter"
+  }
+}

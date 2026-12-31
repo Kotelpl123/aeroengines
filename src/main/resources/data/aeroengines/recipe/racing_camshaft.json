@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "8": {
+      "tag": "c:ingots/titanium"
+    },
+    "Z": {
+      "item": "aeroengines:camshaft"
+    }
+  },
+  "pattern": [
+    "8Z8"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:racing_camshaft"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:catalytic_converter",
+  "properties": {
+    "sable:mass": 0.03,
+    "sable:volume": 0.15
+  }
+}

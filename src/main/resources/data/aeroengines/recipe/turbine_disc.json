@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "BIB",
+    "IXI",
+    "BIB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbine_disc"
+  }
+}

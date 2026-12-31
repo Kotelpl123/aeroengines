@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:turbine_disc",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "B2B",
+    "2X2",
+    "B2B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbine_disc",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    " BR",
+    "iPB",
+    "  i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:impact_driver"
+  }
+}

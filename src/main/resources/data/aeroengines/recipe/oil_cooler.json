@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "OFO",
+    "1F1",
+    "OFO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:oil_cooler"
+  }
+}

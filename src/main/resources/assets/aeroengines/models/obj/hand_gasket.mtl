@@ -1,0 +1,11 @@
+newmtl copper
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/copper
+
+newmtl motor_red
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/motor_red
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore

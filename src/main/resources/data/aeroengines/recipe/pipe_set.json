@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    "FO ",
+    "OFO",
+    " OF"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:pipe_set"
+  }
+}

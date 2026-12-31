@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "e": {
+      "tag": "c:plates/gold"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    },
+    "t": {
+      "item": "aeroengines:exhaust_tube"
+    }
+  },
+  "pattern": [
+    "IeI",
+    "tqt",
+    "IeI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:catalytic_converter"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:rain_flap",
+  "properties": {
+    "sable:mass": 0.009,
+    "sable:volume": 0.04
+  }
+}

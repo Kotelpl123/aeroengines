@@ -1,0 +1,256 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "shaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_shaft"
+      },
+      "places": 2,
+      "each": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "bearing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "places": 3,
+      "oil": true
+    },
+    {
+      "parts": [
+        "compressor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:compressor_disc"
+      },
+      "places": 13,
+      "fastener": "stud",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "liner"
+      ],
+      "ingredient": {
+        "item": "aeroengines:combustion_chamber"
+      },
+      "each": 4,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "turbine"
+      ],
+      "ingredient": {
+        "item": "aeroengines:turbine_disc"
+      },
+      "places": 8,
+      "fastener": "stud",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "core_case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "each": 4,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "injector"
+      ],
+      "ingredient": {
+        "item": "aeroengines:fuel_injector"
+      },
+      "places": 20,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "accessory_case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:accessory_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "fuel_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "starter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:electric_starter"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "controller"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_computer"
+      },
+      "each": 2,
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "each": 4,
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "casing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "each": 4,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "fan_blade"
+      ],
+      "ingredient": {
+        "item": "aeroengines:fan_blade"
+      },
+      "places": 22
+    },
+    {
+      "parts": [
+        "spinner"
+      ],
+      "ingredient": {
+        "item": "aeroengines:nose_cone"
+      },
+      "fastener": "screw",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "fan_case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "each": 4,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "nozzle"
+      ],
+      "ingredient": {
+        "item": "aeroengines:jet_nozzle"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "pylon"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "cowl"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cowl_panel"
+      },
+      "each": 12,
+      "fastener": "screw",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:air_intake"
+      },
+      "each": 3,
+      "fastener": "bolt",
+      "fasteners": 6
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:large_turbofan_engine"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "l": {
+      "tag": "c:slime_balls"
+    }
+  },
+  "pattern": [
+    "III",
+    "lAl",
+    "I I"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:engine_stand"
+  }
+}

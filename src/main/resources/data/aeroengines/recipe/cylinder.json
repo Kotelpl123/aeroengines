@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "p": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "IAI",
+    "IpI",
+    "IAI"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:cylinder"
+  }
+}

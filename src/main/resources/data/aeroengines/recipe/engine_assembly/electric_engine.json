@@ -1,0 +1,96 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "rotor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_shaft"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "bearing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "coil",
+        "stator"
+      ],
+      "ingredient": {
+        "item": "aeroengines:stator_coil"
+      },
+      "places": 6,
+      "fastener": "screw",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "magnets"
+      ],
+      "ingredient": {
+        "item": "aeroengines:magnet_rotor"
+      },
+      "places": 2,
+      "fastener": "stud",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "housing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "controller"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_computer"
+      },
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:electric_engine"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "create:large_cogwheel"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    }
+  },
+  "pattern": [
+    " k ",
+    "kGk",
+    " k "
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:planetary_set"
+  }
+}

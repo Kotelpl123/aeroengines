@@ -1,0 +1,39 @@
+newmtl magnesium
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/magnesium
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl screen
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/screen
+
+newmtl yellow
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/yellow
+
+newmtl data_plate
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/data_plate
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl rubber
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/rubber
+
+newmtl brass
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/brass
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl cable
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/cable

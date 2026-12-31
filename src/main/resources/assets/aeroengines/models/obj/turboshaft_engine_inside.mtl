@@ -1,0 +1,31 @@
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl brass
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/brass
+
+newmtl blade
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/blade
+
+newmtl alu_smooth
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu_smooth
+
+newmtl inconel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/inconel
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl exhaust
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/exhaust

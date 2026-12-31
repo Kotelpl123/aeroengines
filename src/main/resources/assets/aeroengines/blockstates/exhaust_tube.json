@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "wrapped=false": { "model": "aeroengines:block/exhaust_tube_straight" },
+    "wrapped=true": { "model": "aeroengines:block/exhaust_tube_straight_wrapped" }
+  }
+}

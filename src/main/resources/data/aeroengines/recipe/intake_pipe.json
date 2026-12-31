@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "IFI"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:intake_pipe"
+  }
+}

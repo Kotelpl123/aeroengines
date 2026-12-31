@@ -1,0 +1,18 @@
+{
+  "values": [
+    "aeroengines:jet_fuel",
+    "aeroengines:flowing_jet_fuel",
+    {
+      "id": "#c:kerosene",
+      "required": false
+    },
+    {
+      "id": "#c:rocket_fuel",
+      "required": false
+    },
+    {
+      "id": "#rocketnautics:rocket_fuel",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    }
+  },
+  "pattern": [
+    "qEq",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:cathode"
+  }
+}

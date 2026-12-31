@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "I I",
+    "ISI"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:engine_casing"
+  }
+}

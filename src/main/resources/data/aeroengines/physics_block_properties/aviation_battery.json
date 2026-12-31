@@ -1,0 +1,28 @@
+{
+  "selector": "aeroengines:aviation_battery",
+  "properties": {
+    "sable:mass": 0.07,
+    "sable:volume": 0.15525,
+    "sable:inertia": [
+      0.00861,
+      0.00911,
+      0.00606
+    ]
+  },
+  "overrides": {
+    "facing=east": {
+      "sable:inertia": [
+        0.00606,
+        0.00911,
+        0.00861
+      ]
+    },
+    "facing=west": {
+      "sable:inertia": [
+        0.00606,
+        0.00911,
+        0.00861
+      ]
+    }
+  }
+}

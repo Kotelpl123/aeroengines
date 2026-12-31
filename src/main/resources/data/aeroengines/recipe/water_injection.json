@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "U": {
+      "item": "create:mechanical_pump"
+    },
+    "v": {
+      "item": "create:fluid_valve"
+    }
+  },
+  "pattern": [
+    " v ",
+    "OUO",
+    "FFF"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:water_injection"
+  }
+}

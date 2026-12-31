@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#c:plates/aluminum",
+    "#c:plates/aluminium",
+    "#c:plates/titanium",
+    "#c:plates/nickel_alloy",
+    "#c:plates/magnesium"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "4": {
+      "tag": "c:plates/magnesium"
+    },
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    }
+  },
+  "pattern": [
+    "252",
+    "4 4"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:lightening_kit"
+  }
+}

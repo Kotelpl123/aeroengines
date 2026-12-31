@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    },
+    "m": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "kmk",
+    "IBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:supercharger"
+  }
+}

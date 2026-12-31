@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    }
+  },
+  "pattern": [
+    "  k",
+    " i ",
+    "i  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:torque_wrench"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "111",
+    "FFF",
+    "111"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:intercooler"
+  }
+}

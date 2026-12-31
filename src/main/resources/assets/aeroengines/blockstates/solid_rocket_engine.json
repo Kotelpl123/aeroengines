@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "aeroengines:block/solid_rocket_engine" }
+  }
+}

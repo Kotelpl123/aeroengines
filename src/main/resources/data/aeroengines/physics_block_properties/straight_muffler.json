@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:straight_muffler",
+  "properties": {
+    "sable:mass": 0.022,
+    "sable:volume": 0.15
+  }
+}

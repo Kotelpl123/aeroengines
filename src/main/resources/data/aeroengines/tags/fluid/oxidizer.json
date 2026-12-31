@@ -1,0 +1,18 @@
+{
+  "values": [
+    "aeroengines:liquid_oxygen",
+    "aeroengines:flowing_liquid_oxygen",
+    {
+      "id": "#c:liquid_oxygen",
+      "required": false
+    },
+    {
+      "id": "#c:oxygen",
+      "required": false
+    },
+    {
+      "id": "#rocketnautics:oxidizer",
+      "required": false
+    }
+  ]
+}

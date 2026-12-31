@@ -1,0 +1,210 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "injector"
+      ],
+      "ingredient": {
+        "item": "aeroengines:injector_plate"
+      },
+      "each": 3
+    },
+    {
+      "parts": [
+        "chamber"
+      ],
+      "ingredient": {
+        "item": "aeroengines:combustion_chamber"
+      },
+      "each": 6,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "nozzle"
+      ],
+      "ingredient": {
+        "item": "aeroengines:rocket_nozzle"
+      },
+      "each": 8,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "gimbal"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gimbal"
+      },
+      "each": 2,
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:turbopump"
+      },
+      "each": 3,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "gas_generator"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gas_generator"
+      },
+      "each": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "feed"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "places": 2,
+      "each": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "valve"
+      ],
+      "ingredient": {
+        "item": "aeroengines:propellant_valve"
+      },
+      "places": 2,
+      "each": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "manifold"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "each": 8,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "exhaust"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "each": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "controller"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_computer"
+      },
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "each": 2,
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "skirt"
+      ],
+      "ingredient": {
+        "item": "aeroengines:rocket_nozzle"
+      },
+      "places": 6,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "actuator"
+      ],
+      "ingredient": {
+        "item": "aeroengines:hydraulic_actuator"
+      },
+      "places": 2,
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:heavy_rocket_engine"
+  }
+}

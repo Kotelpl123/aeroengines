@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:jet_nozzle",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "S2S",
+    "2 2",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:jet_nozzle",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

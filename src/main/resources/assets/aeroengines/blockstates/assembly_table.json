@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,half=main": { "model": "aeroengines:block/assembly_table" },
+    "facing=north,half=other": { "model": "aeroengines:block/assembly_table_other" },
+    "facing=east,half=main": { "model": "aeroengines:block/assembly_table", "y": 90 },
+    "facing=east,half=other": { "model": "aeroengines:block/assembly_table_other", "y": 90 },
+    "facing=south,half=main": { "model": "aeroengines:block/assembly_table", "y": 180 },
+    "facing=south,half=other": { "model": "aeroengines:block/assembly_table_other", "y": 180 },
+    "facing=west,half=main": { "model": "aeroengines:block/assembly_table", "y": 270 },
+    "facing=west,half=other": { "model": "aeroengines:block/assembly_table_other", "y": 270 }
+  }
+}

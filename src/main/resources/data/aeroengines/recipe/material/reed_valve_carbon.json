@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:reed_valve",
+  "key": {
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "n5n",
+    "n5n"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:reed_valve",
+    "components": {
+      "aeroengines:material": "carbon"
+    }
+  }
+}

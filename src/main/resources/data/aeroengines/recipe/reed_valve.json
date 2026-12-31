@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nIn",
+    "nIn"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:reed_valve"
+  }
+}

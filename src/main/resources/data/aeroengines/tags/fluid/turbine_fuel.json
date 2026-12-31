@@ -1,0 +1,22 @@
+{
+  "values": [
+    "aeroengines:jet_fuel",
+    "aeroengines:flowing_jet_fuel",
+    {
+      "id": "#c:kerosene",
+      "required": false
+    },
+    {
+      "id": "#c:jet_fuel",
+      "required": false
+    },
+    {
+      "id": "#c:diesel",
+      "required": false
+    },
+    {
+      "id": "#c:biodiesel",
+      "required": false
+    }
+  ]
+}

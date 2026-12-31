@@ -1,0 +1,47 @@
+newmtl paint_grey
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/paint_grey
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl alu_smooth
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu_smooth
+
+newmtl cylinder
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/cylinder
+
+newmtl harness
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/harness
+
+newmtl exhaust
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/exhaust
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl brass
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/brass
+
+newmtl hose
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/hose
+
+newmtl primer
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/primer

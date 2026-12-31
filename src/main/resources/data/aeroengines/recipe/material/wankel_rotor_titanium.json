@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:wankel_rotor",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    " i ",
+    "iXi",
+    "222"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:wankel_rotor",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

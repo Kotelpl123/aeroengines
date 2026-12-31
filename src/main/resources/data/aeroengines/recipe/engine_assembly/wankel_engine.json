@@ -1,0 +1,165 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "crankshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:crankshaft"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "rotor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:wankel_rotor"
+      },
+      "before": [
+        {
+          "item": "aeroengines:piston_ring"
+        }
+      ],
+      "oil": true
+    },
+    {
+      "parts": [
+        "housing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:rotor_housing"
+      },
+      "places": 3,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "gear"
+      ],
+      "ingredient": {
+        "item": "aeroengines:reduction_gear"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "plug"
+      ],
+      "ingredient": {
+        "item": "aeroengines:spark_plug"
+      },
+      "places": 2,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "carburetor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:carburetor"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "exhaust"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "coolant_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "starter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:electric_starter"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "controller"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_computer"
+      },
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:wankel_engine"
+  }
+}

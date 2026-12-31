@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "create:large_cogwheel"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "iIi",
+    "IGI",
+    "iIi"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:flywheel"
+  }
+}

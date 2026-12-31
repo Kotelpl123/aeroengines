@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cylinder_head",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "V": {
+      "item": "aeroengines:valve_gear"
+    }
+  },
+  "pattern": [
+    "VOV",
+    "OAO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:cylinder_head",
+    "components": {
+      "aeroengines:material": "copper"
+    }
+  }
+}

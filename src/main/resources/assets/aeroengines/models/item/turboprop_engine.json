@@ -1,0 +1,32 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "aeroengines:block/obj/magnesium"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": { "layer0": "aeroengines:item/icon/turboprop_engine" }
+    }
+  },
+  "base": {
+    "loader": "neoforge:composite",
+    "children": {
+      "body": { "parent": "aeroengines:block/turboprop_engine" },
+      "rotor": { "parent": "aeroengines:block/turboprop_engine_rotor" }
+    },
+    "item_render_order": [ "body", "rotor" ],
+    "textures": {
+      "particle": "aeroengines:block/obj/magnesium"
+    },
+    "display": {
+      "ground": { "rotation": [0, 0, 0], "translation": [-0.000, 3.042, -2.651], "scale": [0.365, 0.365, 0.365] },
+      "fixed": { "rotation": [0, 90, 0], "translation": [-4.197, 0.067, -0.000], "scale": [0.577, 0.577, 0.577] },
+      "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [-1.937, 4.382, -0.459], "scale": [0.377, 0.377, 0.377] },
+      "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [-1.937, 4.382, -0.459], "scale": [0.377, 0.377, 0.377] },
+      "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [-1.874, 0.042, -1.874], "scale": [0.365, 0.365, 0.365] },
+      "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [1.874, 0.042, 1.874], "scale": [0.365, 0.365, 0.365] }
+    }
+  }
+}

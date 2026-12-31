@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "W": {
+      "tag": "minecraft:planks"
+    },
+    "a": {
+      "item": "create:andesite_casing"
+    }
+  },
+  "pattern": [
+    "III",
+    "WaW",
+    "W W"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:assembly_table"
+  }
+}

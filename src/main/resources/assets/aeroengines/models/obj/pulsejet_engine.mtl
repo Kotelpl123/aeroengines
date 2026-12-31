@@ -1,0 +1,43 @@
+newmtl sheet
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/sheet
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl exhaust
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/exhaust
+
+newmtl burnt
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/burnt
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl ceramic
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/ceramic
+
+newmtl harness
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/harness
+
+newmtl brass
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/brass
+
+newmtl data_plate
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/data_plate

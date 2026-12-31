@@ -1,0 +1,13 @@
+{
+  "loader": "neoforge:obj",
+  "model": "aeroengines:models/obj/automatic_gearbox_rotor.obj",
+  "flip_v": false,
+  "automatic_culling": false,
+  "shade_quads": true,
+  "emissive_ambient": false,
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "aeroengines:block/obj/alu"
+  }
+}

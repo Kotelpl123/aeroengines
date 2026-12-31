@@ -1,0 +1,7 @@
+newmtl sheet
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/sheet
+
+newmtl burnt
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/burnt

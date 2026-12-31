@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "M": {
+      "item": "minecraft:bone_meal"
+    },
+    "r": {
+      "tag": "c:dyes/red"
+    },
+    "v": {
+      "item": "create:fluid_valve"
+    }
+  },
+  "pattern": [
+    " v ",
+    "IMI",
+    "IrI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:fire_extinguisher"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "n",
+    "n"
+  ],
+  "result": {
+    "count": 8,
+    "id": "aeroengines:engine_screw"
+  }
+}

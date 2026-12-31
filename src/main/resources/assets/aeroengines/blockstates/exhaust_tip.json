@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up": { "model": "aeroengines:block/exhaust_tip" },
+    "facing=down": { "model": "aeroengines:block/exhaust_tip", "x": 180 },
+    "facing=north": { "model": "aeroengines:block/exhaust_tip", "x": 90 },
+    "facing=east": { "model": "aeroengines:block/exhaust_tip", "x": 90, "y": 90 },
+    "facing=south": { "model": "aeroengines:block/exhaust_tip", "x": 90, "y": 180 },
+    "facing=west": { "model": "aeroengines:block/exhaust_tip", "x": 90, "y": 270 }
+  }
+}

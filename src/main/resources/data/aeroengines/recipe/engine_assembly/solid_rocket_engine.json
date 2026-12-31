@@ -1,0 +1,62 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:motor_case"
+      }
+    },
+    {
+      "parts": [
+        "igniter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:igniter"
+      },
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "nozzle"
+      ],
+      "ingredient": {
+        "item": "aeroengines:rocket_nozzle"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:solid_rocket_engine"
+  }
+}

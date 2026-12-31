@@ -1,0 +1,227 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "crankshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:crankshaft"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "camshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:camshaft"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "crankcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:crankcase"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "piston"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_piston"
+      },
+      "places": 4,
+      "before": [
+        {
+          "item": "aeroengines:piston_ring"
+        }
+      ],
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "cylinder"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cylinder"
+      },
+      "places": 4,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "valves"
+      ],
+      "ingredient": {
+        "item": "aeroengines:valve_gear"
+      },
+      "places": 4,
+      "fastener": "screw",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "accessory_case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:accessory_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "fuel_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "magneto"
+      ],
+      "ingredient": {
+        "item": "aeroengines:magneto"
+      },
+      "places": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:intake_pipe"
+      },
+      "places": 4,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "carburetor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:carburetor"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "exhaust",
+        "collector"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "places": 4,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "plug"
+      ],
+      "ingredient": {
+        "item": "aeroengines:spark_plug"
+      },
+      "places": 8,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "starter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:electric_starter"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "cowl"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cowl_panel"
+      },
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:inline_engine"
+  }
+}

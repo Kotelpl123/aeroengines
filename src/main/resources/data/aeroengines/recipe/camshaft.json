@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "create:shaft"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nXn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:camshaft"
+  }
+}

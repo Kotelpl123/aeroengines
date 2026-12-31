@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "i i",
+    " A ",
+    "i i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:engine_mount"
+  }
+}

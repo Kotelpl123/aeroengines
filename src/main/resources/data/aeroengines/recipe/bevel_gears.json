@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": {
+      "item": "create:large_cogwheel"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    }
+  },
+  "pattern": [
+    "G ",
+    "ik"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:bevel_gears"
+  }
+}

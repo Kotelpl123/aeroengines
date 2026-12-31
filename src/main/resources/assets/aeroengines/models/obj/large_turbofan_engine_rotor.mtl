@@ -1,0 +1,7 @@
+newmtl composite
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/composite
+
+newmtl spinner
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/spinner

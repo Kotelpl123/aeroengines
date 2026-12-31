@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    }
+  },
+  "pattern": [
+    "B",
+    "q",
+    "n"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:spark_plug"
+  }
+}

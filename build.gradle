@@ -1,0 +1,104 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = '2.2.2'
+group = 'com.aeroengines'
+
+base {
+    archivesName = 'aeroengines-neoforge-1.21.1'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.createmod.net' }          // Create, Ponder (Catnip)
+    maven { url = 'https://maven.tterrag.com' }            // Flywheel
+    maven { url = 'https://maven.ithundxr.dev/snapshots' } // Registrate
+}
+
+dependencies {
+    implementation("com.simibubi.create:create-1.21.1:6.0.10-280") { transitive = false }
+    implementation("net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1")
+    implementation("dev.engine-room.flywheel:flywheel-neoforge-1.21.1:1.0.6")
+    implementation("com.tterrag.registrate:Registrate:MC1.21-1.3.0+67")
+
+    // Sable (physics) and the two libraries it carries inside. Only compiled against: at run time they come from
+    // run/mods, exactly as a player has them. See README, "Budowanie".
+    compileOnly files('libs/sable-neoforge-1.21.1-2.0.6.jar',
+        'libs/sable-companion-common-1.21.1-1.6.0.jar',
+        'libs/veil-neoforge-1.21.1-4.3.2.jar')
+
+    testImplementation 'org.joml:joml:1.10.5' // the one Minecraft has
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.1' // engine model only, no Minecraft
+    testImplementation 'com.google.code.gson:gson:2.10.1'       // resource files
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+neoForge {
+    version = '21.1.268'
+
+    runs {
+        client {
+            client()
+        }
+        // Dev-only tour (com.aeroengines.dev.Showcase): makes a flat world, saves pictures to run/screenshots, quits.
+        showcase {
+            client()
+            // -Ptour=flames,flight shows only those parts
+            systemProperty 'aeroengines.showcase', providers.gradleProperty('tour').getOrElse('all')
+            // silent, unless it is asked for with -Psound
+            systemProperty 'aeroengines.showcase.sound', providers.gradleProperty('sound').isPresent().toString()
+            programArguments.addAll('--width', '1280', '--height', '720')
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        // Runs the game tests in src/main/java/com/aeroengines/test and exits.
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.findProperty('gametests') ?: 'aeroengines,aeroengines_realism,aeroengines_gearbox'
+        }
+        configureEach {
+            // -Pheap=1300m leaves room for a game that is already open
+            jvmArguments.addAll('-Xmx' + (project.findProperty('heap') ?: '2200m'), '-XX:ActiveProcessorCount=4')
+        }
+    }
+
+    mods {
+        aeroengines {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    systemProperty 'junit.jupiter.execution.parallel.enabled', 'true'
+    systemProperty 'junit.jupiter.execution.parallel.mode.default', 'concurrent'
+    systemProperty 'junit.jupiter.execution.parallel.config.strategy', 'fixed'
+    systemProperty 'junit.jupiter.execution.parallel.config.fixed.parallelism', '4'
+}
+
+tasks.named('processResources') {
+    inputs.property 'version', project.version
+    filesMatching('META-INF/neoforge.mods.toml') {
+        expand version: project.version
+    }
+}
+
+tasks.named('jar') {
+    // Game tests and their structure only matter in the dev gameTestServer run.
+    exclude 'com/aeroengines/test/**'
+    exclude 'com/aeroengines/dev/**'
+    exclude 'com/aeroengines/client/Robot*'
+    exclude 'data/aeroengines/structure/**', 'data/aeroengines_realism/**', 'data/aeroengines_gearbox/**'
+    from(['COPYING.LESSER', 'COPYING']) { into 'META-INF' }
+}

@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:chamber_muffler",
+  "properties": {
+    "sable:mass": 0.045,
+    "sable:volume": 0.15
+  }
+}

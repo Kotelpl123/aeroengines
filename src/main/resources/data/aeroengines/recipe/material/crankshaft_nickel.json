@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:crankshaft",
+  "key": {
+    "9": {
+      "item": "aeroengines:nickel_alloy_ingot"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "X9 ",
+    " 9 ",
+    " 9X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:crankshaft",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

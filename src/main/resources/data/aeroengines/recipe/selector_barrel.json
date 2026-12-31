@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nkn",
+    "IXI",
+    "nkn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:selector_barrel"
+  }
+}

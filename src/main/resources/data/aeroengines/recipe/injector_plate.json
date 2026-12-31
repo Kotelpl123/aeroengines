@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "FFF",
+    "SSS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:injector_plate"
+  }
+}

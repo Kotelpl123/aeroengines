@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:rocket_nozzle",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    " O ",
+    "O6O",
+    "6 6"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rocket_nozzle",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

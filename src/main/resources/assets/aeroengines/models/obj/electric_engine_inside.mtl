@@ -1,0 +1,23 @@
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl copper
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/copper
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl cylinder
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/cylinder
+
+newmtl brass
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/brass

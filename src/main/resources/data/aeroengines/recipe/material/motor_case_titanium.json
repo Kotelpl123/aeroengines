@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:motor_case",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "2I2",
+    "2 2",
+    "2I2"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:motor_case",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "8": {
+      "tag": "c:ingots/titanium"
+    },
+    "Q": {
+      "item": "aeroengines:turbopump"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "3Q3",
+    "8X8"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbopump_boost"
+  }
+}

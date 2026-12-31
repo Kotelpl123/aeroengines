@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "minecraft:chain"
+    },
+    "l": {
+      "tag": "c:slime_balls"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "lnl",
+    "LnL",
+    "lnl"
+  ],
+  "result": {
+    "count": 16,
+    "id": "aeroengines:shift_cable"
+  }
+}

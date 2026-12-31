@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nFn",
+    " O "
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:fuel_injector"
+  }
+}

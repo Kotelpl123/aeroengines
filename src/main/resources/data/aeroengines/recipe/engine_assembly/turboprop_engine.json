@@ -1,0 +1,212 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "shaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_shaft"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "bearing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "compressor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:compressor_disc"
+      },
+      "places": 4,
+      "fastener": "stud",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "liner"
+      ],
+      "ingredient": {
+        "item": "aeroengines:combustion_chamber"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "turbine"
+      ],
+      "ingredient": {
+        "item": "aeroengines:turbine_disc"
+      },
+      "places": 2,
+      "fastener": "stud",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "casing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "combustor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "injector",
+        "injector_ring"
+      ],
+      "ingredient": {
+        "item": "aeroengines:fuel_injector"
+      },
+      "places": 14,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "igniter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:igniter"
+      },
+      "places": 2,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "gear"
+      ],
+      "ingredient": {
+        "item": "aeroengines:reduction_gear"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "exhaust"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "each": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:air_intake"
+      },
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "accessory_case"
+      ],
+      "ingredient": {
+        "item": "aeroengines:accessory_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "fuel_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "starter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:electric_starter"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turboprop_engine"
+  }
+}

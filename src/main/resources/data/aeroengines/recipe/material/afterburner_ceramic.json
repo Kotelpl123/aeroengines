@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:afterburner",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "H": {
+      "item": "aeroengines:combustion_chamber"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "f": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "6O6",
+    "fHf",
+    "6 6"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:afterburner",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

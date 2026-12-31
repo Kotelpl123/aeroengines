@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "create:large_cogwheel"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "kGk",
+    "IBI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:reduction_gear"
+  }
+}

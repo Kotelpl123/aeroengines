@@ -1,0 +1,15 @@
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light

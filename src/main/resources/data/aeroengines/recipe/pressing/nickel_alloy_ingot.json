@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "aeroengines:nickel_alloy_ingot"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeroengines:nickel_alloy_sheet"
+    }
+  ]
+}

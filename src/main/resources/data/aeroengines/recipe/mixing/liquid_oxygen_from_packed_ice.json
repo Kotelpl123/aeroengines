@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:packed_ice"
+    }
+  ],
+  "results": [
+    {
+      "amount": 900,
+      "id": "aeroengines:liquid_oxygen"
+    }
+  ]
+}

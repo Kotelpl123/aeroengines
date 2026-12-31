@@ -1,0 +1,51 @@
+newmtl alu_smooth
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu_smooth
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl motor_red
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/motor_red
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl printed
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/printed
+
+newmtl cable
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/cable
+
+newmtl motor_blue
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/motor_blue
+
+newmtl electronics
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/electronics
+
+newmtl burnt
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/burnt
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl harness
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/harness

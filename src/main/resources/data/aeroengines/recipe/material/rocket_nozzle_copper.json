@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:rocket_nozzle",
+  "key": {
+    "O": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    " O ",
+    "OOO",
+    "O O"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rocket_nozzle",
+    "components": {
+      "aeroengines:material": "copper"
+    }
+  }
+}

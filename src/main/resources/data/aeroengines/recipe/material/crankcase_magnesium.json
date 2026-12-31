@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:crankcase",
+  "key": {
+    "4": {
+      "tag": "c:plates/magnesium"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "4A4",
+    "A A",
+    "4A4"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:crankcase",
+    "components": {
+      "aeroengines:material": "magnesium"
+    }
+  }
+}

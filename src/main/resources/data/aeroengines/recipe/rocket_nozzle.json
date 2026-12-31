@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    " O ",
+    "OSO",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rocket_nozzle"
+  }
+}

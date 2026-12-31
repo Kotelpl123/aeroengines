@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "IiI",
+    "I I",
+    "IiI"
+  ],
+  "result": {
+    "count": 8,
+    "id": "aeroengines:exhaust_tube"
+  }
+}

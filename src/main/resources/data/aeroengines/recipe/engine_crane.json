@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "L": {
+      "item": "minecraft:chain"
+    },
+    "U": {
+      "item": "create:mechanical_pump"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "iiL",
+    "iU ",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:engine_crane"
+  }
+}

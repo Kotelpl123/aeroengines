@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:combustion_chamber",
+  "key": {
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "f": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "O O",
+    "OfO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:combustion_chamber",
+    "components": {
+      "aeroengines:material": "copper"
+    }
+  }
+}

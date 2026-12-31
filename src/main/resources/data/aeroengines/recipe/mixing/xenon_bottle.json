@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:plates/iron"
+    },
+    {
+      "tag": "c:plates/copper"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 1000,
+      "fluid": "aeroengines:liquid_oxygen"
+    }
+  ],
+  "results": [
+    {
+      "id": "aeroengines:xenon_bottle"
+    }
+  ]
+}

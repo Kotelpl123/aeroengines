@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:flame_damper",
+  "properties": {
+    "sable:mass": 0.018,
+    "sable:volume": 0.04
+  }
+}

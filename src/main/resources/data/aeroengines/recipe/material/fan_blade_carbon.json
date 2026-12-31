@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:fan_blade",
+  "key": {
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "5",
+    "5",
+    "i"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:fan_blade",
+    "components": {
+      "aeroengines:material": "carbon"
+    }
+  }
+}

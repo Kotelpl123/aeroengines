@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:crankshaft",
+  "key": {
+    "8": {
+      "tag": "c:ingots/titanium"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "X8 ",
+    " 8 ",
+    " 8X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:crankshaft",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

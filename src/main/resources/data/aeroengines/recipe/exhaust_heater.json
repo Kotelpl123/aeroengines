@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "t": {
+      "item": "aeroengines:exhaust_tube"
+    }
+  },
+  "pattern": [
+    "OOO",
+    "CtC",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:exhaust_heater"
+  }
+}

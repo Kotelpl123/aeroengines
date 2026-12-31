@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:exhaust_tip",
+  "properties": {
+    "sable:mass": 0.006,
+    "sable:volume": 0.04
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "f": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "OBO",
+    "B B",
+    "OfO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:combustion_chamber"
+  }
+}

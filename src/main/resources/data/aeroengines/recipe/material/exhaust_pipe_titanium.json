@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:exhaust_pipe",
+  "key": {
+    "8": {
+      "tag": "c:ingots/titanium"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "8F8"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:exhaust_pipe",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

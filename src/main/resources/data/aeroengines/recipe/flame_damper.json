@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "t": {
+      "item": "aeroengines:exhaust_tube"
+    }
+  },
+  "pattern": [
+    "i i",
+    "ItI",
+    "i i"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:flame_damper"
+  }
+}

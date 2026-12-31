@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:motor_case",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "1I1",
+    "1 1",
+    "1I1"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:motor_case",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

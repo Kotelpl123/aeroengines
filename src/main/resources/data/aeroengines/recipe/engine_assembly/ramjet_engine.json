@@ -1,0 +1,113 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "body"
+      ],
+      "ingredient": {
+        "item": "aeroengines:nose_cone"
+      },
+      "fastener": "screw",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "fuel_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "injector"
+      ],
+      "ingredient": {
+        "item": "aeroengines:fuel_injector"
+      },
+      "places": 6,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "flame_holder"
+      ],
+      "ingredient": {
+        "item": "aeroengines:flame_holder"
+      },
+      "places": 5,
+      "fastener": "bolt",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "liner"
+      ],
+      "ingredient": {
+        "item": "aeroengines:combustion_chamber"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "casing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cowl_panel"
+      },
+      "each": 6,
+      "fastener": "screw",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:air_intake"
+      },
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "nozzle"
+      ],
+      "ingredient": {
+        "item": "aeroengines:jet_nozzle"
+      },
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:ramjet_engine"
+  }
+}

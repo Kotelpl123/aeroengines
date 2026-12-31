@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "r": {
+      "tag": "c:dyes/red"
+    }
+  },
+  "pattern": [
+    "IAI",
+    "iri"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:repair_kit"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "aeroengines:block/ramjet_engine" }
+  }
+}

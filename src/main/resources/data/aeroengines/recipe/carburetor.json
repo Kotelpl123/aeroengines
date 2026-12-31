@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "v": {
+      "item": "create:fluid_valve"
+    }
+  },
+  "pattern": [
+    "OvO",
+    "IFI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:carburetor"
+  }
+}

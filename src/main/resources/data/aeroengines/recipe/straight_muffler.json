@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "t": {
+      "item": "aeroengines:exhaust_tube"
+    },
+    "w": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "pattern": [
+    "III",
+    "twt",
+    "III"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:straight_muffler"
+  }
+}

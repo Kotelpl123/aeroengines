@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:exhaust_tube",
+  "properties": {
+    "sable:mass": 0.014,
+    "sable:volume": 0.04
+  }
+}

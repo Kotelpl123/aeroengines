@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "t": {
+      "item": "aeroengines:exhaust_tube"
+    }
+  },
+  "pattern": [
+    "iI",
+    "t "
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rain_flap"
+  }
+}

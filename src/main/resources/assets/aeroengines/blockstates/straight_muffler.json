@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "aeroengines:block/straight_muffler" },
+    "axis=z": { "model": "aeroengines:block/straight_muffler", "x": 90 },
+    "axis=x": { "model": "aeroengines:block/straight_muffler", "x": 90, "y": 90 }
+  }
+}

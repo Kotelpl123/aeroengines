@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cylinder_head",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "V": {
+      "item": "aeroengines:valve_gear"
+    }
+  },
+  "pattern": [
+    "V1V",
+    "1A1"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:cylinder_head",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:fan_blade",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "1",
+    "1",
+    "i"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:fan_blade",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

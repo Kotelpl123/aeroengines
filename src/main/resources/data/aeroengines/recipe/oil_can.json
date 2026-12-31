@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "n ",
+    "OO",
+    "OO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:oil_can"
+  }
+}

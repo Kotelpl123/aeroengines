@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    }
+  },
+  "pattern": [
+    "qOq",
+    "O O",
+    "qOq"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:discharge_channel"
+  }
+}

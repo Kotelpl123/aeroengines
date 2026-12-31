@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:air_intake",
+  "key": {
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    }
+  },
+  "pattern": [
+    "B5B",
+    "5 5",
+    "B5B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:air_intake",
+    "components": {
+      "aeroengines:material": "carbon"
+    }
+  }
+}

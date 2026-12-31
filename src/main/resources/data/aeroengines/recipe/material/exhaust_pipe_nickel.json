@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:exhaust_pipe",
+  "key": {
+    "9": {
+      "item": "aeroengines:nickel_alloy_ingot"
+    },
+    "F": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    "9F9"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:exhaust_pipe",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "aeroengines:block/aviation_battery" },
+    "facing=east": { "model": "aeroengines:block/aviation_battery", "y": 90 },
+    "facing=south": { "model": "aeroengines:block/aviation_battery", "y": 180 },
+    "facing=west": { "model": "aeroengines:block/aviation_battery", "y": 270 }
+  }
+}

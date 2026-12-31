@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "T": {
+      "item": "aeroengines:turbine_disc"
+    },
+    "U": {
+      "item": "create:mechanical_pump"
+    }
+  },
+  "pattern": [
+    "BUB",
+    "TPT",
+    "BUB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbopump"
+  }
+}

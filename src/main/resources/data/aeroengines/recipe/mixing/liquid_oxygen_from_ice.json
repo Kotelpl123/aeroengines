@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:ice"
+    }
+  ],
+  "results": [
+    {
+      "amount": 100,
+      "id": "aeroengines:liquid_oxygen"
+    }
+  ]
+}

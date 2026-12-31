@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:air_intake",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    }
+  },
+  "pattern": [
+    "B1B",
+    "1 1",
+    "B1B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:air_intake",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

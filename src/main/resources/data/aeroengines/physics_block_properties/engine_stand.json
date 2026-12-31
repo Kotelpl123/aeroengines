@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:engine_stand",
+  "properties": {
+    "sable:mass": 0.045,
+    "sable:volume": 0.1
+  }
+}

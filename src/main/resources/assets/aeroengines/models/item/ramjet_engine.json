@@ -1,0 +1,24 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "aeroengines:block/obj/alu_smooth"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": { "layer0": "aeroengines:item/icon/ramjet_engine" }
+    }
+  },
+  "base": {
+    "parent": "aeroengines:block/ramjet_engine",
+    "display": {
+      "ground": { "rotation": [0, 0, 0], "translation": [0.000, 3.000, -0.788], "scale": [0.179, 0.179, 0.179] },
+      "fixed": { "rotation": [0, 90, 0], "translation": [-1.248, 0.000, -0.000], "scale": [0.284, 0.284, 0.284] },
+      "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [-0.576, 3.056, -0.149], "scale": [0.185, 0.185, 0.185] },
+      "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [-0.576, 3.056, -0.149], "scale": [0.185, 0.185, 0.185] },
+      "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [-0.557, 0.000, -0.557], "scale": [0.179, 0.179, 0.179] },
+      "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [0.557, 0.000, 0.557], "scale": [0.179, 0.179, 0.179] }
+    }
+  }
+}

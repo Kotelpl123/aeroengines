@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:compressor_disc",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "222",
+    "2X2",
+    "222"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:compressor_disc",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "v": {
+      "item": "create:fluid_valve"
+    }
+  },
+  "pattern": [
+    "OvO",
+    "IEI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:propellant_valve"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "mainshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gear_shaft"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "bevels"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bevel_gears"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "planets"
+      ],
+      "ingredient": {
+        "item": "aeroengines:planetary_set"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "gearcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 10
+    },
+    {
+      "parts": [
+        "quill"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "places": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "top"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 12
+    },
+    {
+      "parts": [
+        "coupling"
+      ],
+      "ingredient": {
+        "item": "aeroengines:shaft_coupling"
+      },
+      "places": 3,
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "filter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:oil_sump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rotor_gearbox"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:reed_valve",
+  "key": {
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "n3n",
+    "n3n"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:reed_valve",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

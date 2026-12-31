@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:stator_coil",
+  "key": {
+    "7": {
+      "tag": "c:ingots/aluminum"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "777",
+    "iii",
+    "777"
+  ],
+  "result": {
+    "count": 4,
+    "id": "aeroengines:stator_coil",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "aeroengines:block/v12_engine" }
+  }
+}

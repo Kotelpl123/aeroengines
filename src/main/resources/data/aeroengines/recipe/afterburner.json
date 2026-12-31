@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "aeroengines:combustion_chamber"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "f": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "SOS",
+    "fHf",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:afterburner"
+  }
+}

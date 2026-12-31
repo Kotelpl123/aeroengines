@@ -1,0 +1,3 @@
+newmtl heat_wrap
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/heat_wrap

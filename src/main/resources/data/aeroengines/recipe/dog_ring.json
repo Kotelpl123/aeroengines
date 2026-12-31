@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "tag": "c:ingots/iron"
+    },
+    "k": {
+      "item": "create:cogwheel"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nin",
+    "iki",
+    "nin"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:dog_ring"
+  }
+}

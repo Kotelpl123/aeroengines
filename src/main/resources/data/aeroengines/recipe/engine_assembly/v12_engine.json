@@ -1,0 +1,279 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "crankshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:crankshaft"
+      },
+      "each": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "crankcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:crankcase"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 12
+    },
+    {
+      "parts": [
+        "piston"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_piston"
+      },
+      "places": 12,
+      "before": [
+        {
+          "item": "aeroengines:piston_ring"
+        }
+      ],
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "bank"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cylinder_block"
+      },
+      "places": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "camshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:camshaft"
+      },
+      "places": 2,
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "head"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cylinder_head"
+      },
+      "places": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "gear"
+      ],
+      "ingredient": {
+        "item": "aeroengines:reduction_gear"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "supercharger"
+      ],
+      "ingredient": {
+        "item": "aeroengines:supercharger"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "aftercooler"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cooler"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "intake_trunk"
+      ],
+      "ingredient": {
+        "item": "aeroengines:intake_pipe"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:intake_pipe"
+      },
+      "places": 6,
+      "fastener": "bolt",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "carburetor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:carburetor"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "fuel_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "coolant_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "magneto"
+      ],
+      "ingredient": {
+        "item": "aeroengines:magneto"
+      },
+      "places": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "exhaust"
+      ],
+      "ingredient": {
+        "item": "aeroengines:exhaust_pipe"
+      },
+      "places": 12,
+      "fastener": "bolt",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "plug"
+      ],
+      "ingredient": {
+        "item": "aeroengines:spark_plug"
+      },
+      "places": 12,
+      "each": 2,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "starter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:electric_starter"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "cooling"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "places": 2,
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:v12_engine"
+  }
+}

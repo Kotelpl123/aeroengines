@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:wankel_rotor",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    " i ",
+    "iXi",
+    "111"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:wankel_rotor",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

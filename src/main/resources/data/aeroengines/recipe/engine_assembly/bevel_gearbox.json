@@ -1,0 +1,91 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "mainshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gear_shaft"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "bevels"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bevel_gears"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "gearcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "quill"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "places": 2,
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "coupling"
+      ],
+      "ingredient": {
+        "item": "aeroengines:shaft_coupling"
+      },
+      "places": 2,
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 1
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:bevel_gearbox"
+  }
+}

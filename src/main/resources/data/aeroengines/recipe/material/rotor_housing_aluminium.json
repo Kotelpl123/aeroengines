@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:rotor_housing",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "A1A",
+    "1 1",
+    "A1A"
+  ],
+  "result": {
+    "count": 3,
+    "id": "aeroengines:rotor_housing",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

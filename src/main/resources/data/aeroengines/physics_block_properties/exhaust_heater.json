@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:exhaust_heater",
+  "properties": {
+    "sable:mass": 0.06,
+    "sable:volume": 0.15
+  }
+}

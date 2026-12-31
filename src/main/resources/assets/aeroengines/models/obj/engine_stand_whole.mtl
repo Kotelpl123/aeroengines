@@ -1,0 +1,19 @@
+newmtl engine_black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/engine_black
+
+newmtl yellow
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/yellow
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl rubber
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/rubber
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light

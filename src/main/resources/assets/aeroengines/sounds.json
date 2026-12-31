@@ -1,0 +1,1640 @@
+{
+  "boxer_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev1",
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "boxer_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev1_muffled",
+        "attenuation_distance": 15
+      }
+    ]
+  },
+  "boxer_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev2",
+        "attenuation_distance": 34
+      }
+    ]
+  },
+  "boxer_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev2_muffled",
+        "attenuation_distance": 17
+      }
+    ]
+  },
+  "boxer_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev3",
+        "attenuation_distance": 38
+      }
+    ]
+  },
+  "boxer_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev3_muffled",
+        "attenuation_distance": 19
+      }
+    ]
+  },
+  "boxer_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev4",
+        "attenuation_distance": 43
+      }
+    ]
+  },
+  "boxer_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev4_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "boxer_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev5",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "boxer_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev5_muffled",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "boxer_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev6",
+        "attenuation_distance": 54
+      }
+    ]
+  },
+  "boxer_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_rev6_muffled",
+        "attenuation_distance": 27
+      }
+    ]
+  },
+  "boxer_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_start",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "boxer_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:boxer_stop",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "inline_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev1",
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "inline_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev1_muffled",
+        "attenuation_distance": 15
+      }
+    ]
+  },
+  "inline_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev2",
+        "attenuation_distance": 34
+      }
+    ]
+  },
+  "inline_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev2_muffled",
+        "attenuation_distance": 17
+      }
+    ]
+  },
+  "inline_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev3",
+        "attenuation_distance": 38
+      }
+    ]
+  },
+  "inline_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev3_muffled",
+        "attenuation_distance": 19
+      }
+    ]
+  },
+  "inline_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev4",
+        "attenuation_distance": 43
+      }
+    ]
+  },
+  "inline_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev4_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "inline_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev5",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "inline_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev5_muffled",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "inline_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev6",
+        "attenuation_distance": 54
+      }
+    ]
+  },
+  "inline_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_rev6_muffled",
+        "attenuation_distance": 27
+      }
+    ]
+  },
+  "inline_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_start",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "inline_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:inline_stop",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "wankel_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev1",
+        "attenuation_distance": 25
+      }
+    ]
+  },
+  "wankel_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev1_muffled",
+        "attenuation_distance": 12
+      }
+    ]
+  },
+  "wankel_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev2",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "wankel_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev2_muffled",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "wankel_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev3",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "wankel_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev3_muffled",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "wankel_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev4",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "wankel_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev4_muffled",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "wankel_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev5",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "wankel_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev5_muffled",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "wankel_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev6",
+        "attenuation_distance": 45
+      }
+    ]
+  },
+  "wankel_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_rev6_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "wankel_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_start",
+        "attenuation_distance": 30
+      }
+    ]
+  },
+  "wankel_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:wankel_stop",
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "rotary_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev1",
+        "attenuation_distance": 35
+      }
+    ]
+  },
+  "rotary_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev1_muffled",
+        "attenuation_distance": 17
+      }
+    ]
+  },
+  "rotary_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev2",
+        "attenuation_distance": 39
+      }
+    ]
+  },
+  "rotary_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev2_muffled",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "rotary_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev3",
+        "attenuation_distance": 45
+      }
+    ]
+  },
+  "rotary_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev3_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "rotary_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev4",
+        "attenuation_distance": 50
+      }
+    ]
+  },
+  "rotary_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev4_muffled",
+        "attenuation_distance": 25
+      }
+    ]
+  },
+  "rotary_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev5",
+        "attenuation_distance": 56
+      }
+    ]
+  },
+  "rotary_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev5_muffled",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "rotary_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev6",
+        "attenuation_distance": 63
+      }
+    ]
+  },
+  "rotary_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_rev6_muffled",
+        "attenuation_distance": 31
+      }
+    ]
+  },
+  "rotary_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_start",
+        "attenuation_distance": 42
+      }
+    ]
+  },
+  "rotary_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:rotary_stop",
+        "attenuation_distance": 37
+      }
+    ]
+  },
+  "radial_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev1",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "radial_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev1_muffled",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "radial_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev2",
+        "attenuation_distance": 45
+      }
+    ]
+  },
+  "radial_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev2_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "radial_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev3",
+        "attenuation_distance": 51
+      }
+    ]
+  },
+  "radial_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev3_muffled",
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "radial_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev4",
+        "attenuation_distance": 58
+      }
+    ]
+  },
+  "radial_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev4_muffled",
+        "attenuation_distance": 29
+      }
+    ]
+  },
+  "radial_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev5",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "radial_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev5_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "radial_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev6",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "radial_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_rev6_muffled",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "radial_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_start",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "radial_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:radial_stop",
+        "attenuation_distance": 42
+      }
+    ]
+  },
+  "large_radial_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev1",
+        "attenuation_distance": 55
+      }
+    ]
+  },
+  "large_radial_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev1_muffled",
+        "attenuation_distance": 27
+      }
+    ]
+  },
+  "large_radial_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev2",
+        "attenuation_distance": 62
+      }
+    ]
+  },
+  "large_radial_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev2_muffled",
+        "attenuation_distance": 31
+      }
+    ]
+  },
+  "large_radial_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev3",
+        "attenuation_distance": 70
+      }
+    ]
+  },
+  "large_radial_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev3_muffled",
+        "attenuation_distance": 35
+      }
+    ]
+  },
+  "large_radial_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev4",
+        "attenuation_distance": 79
+      }
+    ]
+  },
+  "large_radial_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev4_muffled",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "large_radial_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev5",
+        "attenuation_distance": 88
+      }
+    ]
+  },
+  "large_radial_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev5_muffled",
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "large_radial_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev6",
+        "attenuation_distance": 99
+      }
+    ]
+  },
+  "large_radial_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_rev6_muffled",
+        "attenuation_distance": 49
+      }
+    ]
+  },
+  "large_radial_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_start",
+        "attenuation_distance": 66
+      }
+    ]
+  },
+  "large_radial_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:large_radial_stop",
+        "attenuation_distance": 58
+      }
+    ]
+  },
+  "v12_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev1",
+        "attenuation_distance": 45
+      }
+    ]
+  },
+  "v12_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev1_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "v12_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev2",
+        "attenuation_distance": 50
+      }
+    ]
+  },
+  "v12_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev2_muffled",
+        "attenuation_distance": 25
+      }
+    ]
+  },
+  "v12_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev3",
+        "attenuation_distance": 58
+      }
+    ]
+  },
+  "v12_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev3_muffled",
+        "attenuation_distance": 29
+      }
+    ]
+  },
+  "v12_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev4",
+        "attenuation_distance": 65
+      }
+    ]
+  },
+  "v12_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "v12_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev5",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "v12_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev5_muffled",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "v12_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev6",
+        "attenuation_distance": 81
+      }
+    ]
+  },
+  "v12_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_rev6_muffled",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "v12_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_start",
+        "attenuation_distance": 54
+      }
+    ]
+  },
+  "v12_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:v12_stop",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "diesel_rev1": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev1",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "diesel_rev1_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev1_muffled",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "diesel_rev2": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev2",
+        "attenuation_distance": 45
+      }
+    ]
+  },
+  "diesel_rev2_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev2_muffled",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "diesel_rev3": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev3",
+        "attenuation_distance": 51
+      }
+    ]
+  },
+  "diesel_rev3_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev3_muffled",
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "diesel_rev4": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev4",
+        "attenuation_distance": 58
+      }
+    ]
+  },
+  "diesel_rev4_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev4_muffled",
+        "attenuation_distance": 29
+      }
+    ]
+  },
+  "diesel_rev5": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev5",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "diesel_rev5_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev5_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "diesel_rev6": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev6",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "diesel_rev6_muffled": {
+    "subtitle": "subtitles.aeroengines.piston",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_rev6_muffled",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "diesel_start": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_start",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "diesel_stop": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:diesel_stop",
+        "attenuation_distance": 42
+      }
+    ]
+  },
+  "electric_rev1": {
+    "subtitle": "subtitles.aeroengines.electric",
+    "sounds": [
+      {
+        "name": "aeroengines:electric_rev1",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "electric_rev2": {
+    "subtitle": "subtitles.aeroengines.electric",
+    "sounds": [
+      {
+        "name": "aeroengines:electric_rev2",
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "electric_rev3": {
+    "subtitle": "subtitles.aeroengines.electric",
+    "sounds": [
+      {
+        "name": "aeroengines:electric_rev3",
+        "attenuation_distance": 22
+      }
+    ]
+  },
+  "electric_rev4": {
+    "subtitle": "subtitles.aeroengines.electric",
+    "sounds": [
+      {
+        "name": "aeroengines:electric_rev4",
+        "attenuation_distance": 27
+      }
+    ]
+  },
+  "electric_rev5": {
+    "subtitle": "subtitles.aeroengines.electric",
+    "sounds": [
+      {
+        "name": "aeroengines:electric_rev5",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "turboprop_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboprop_whine",
+        "attenuation_distance": 56
+      }
+    ]
+  },
+  "turboprop_low": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboprop_low",
+        "attenuation_distance": 53
+      }
+    ]
+  },
+  "turboprop_low_muffled": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboprop_low_muffled",
+        "attenuation_distance": 26
+      }
+    ]
+  },
+  "turboprop_power": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboprop_power",
+        "attenuation_distance": 80
+      }
+    ]
+  },
+  "turboprop_power_muffled": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboprop_power_muffled",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "turboshaft_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboshaft_whine",
+        "attenuation_distance": 56
+      }
+    ]
+  },
+  "turboshaft_low": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboshaft_low",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "turboshaft_low_muffled": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboshaft_low_muffled",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "turboshaft_power": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboshaft_power",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "turboshaft_power_muffled": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turboshaft_power_muffled",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "turbojet_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turbojet_whine",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "turbojet_low": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:turbojet_low",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "turbojet_roar": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:turbojet_roar",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "fighter_turbofan_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:fighter_turbofan_whine",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "fighter_turbofan_low": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:fighter_turbofan_low",
+        "attenuation_distance": 80
+      }
+    ]
+  },
+  "fighter_turbofan_roar": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:fighter_turbofan_roar",
+        "attenuation_distance": 160
+      }
+    ]
+  },
+  "turbofan_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turbofan_whine",
+        "attenuation_distance": 80
+      }
+    ]
+  },
+  "turbofan_low": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:turbofan_low",
+        "attenuation_distance": 56
+      }
+    ]
+  },
+  "turbofan_roar": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:turbofan_roar",
+        "attenuation_distance": 112
+      }
+    ]
+  },
+  "large_turbofan_whine": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:large_turbofan_whine",
+        "attenuation_distance": 88
+      }
+    ]
+  },
+  "large_turbofan_low": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:large_turbofan_low",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "large_turbofan_roar": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:large_turbofan_roar",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "turbofan_buzz": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:turbofan_buzz",
+        "attenuation_distance": 88
+      }
+    ]
+  },
+  "large_turbofan_buzz": {
+    "subtitle": "subtitles.aeroengines.turbine",
+    "sounds": [
+      {
+        "name": "aeroengines:large_turbofan_buzz",
+        "attenuation_distance": 104
+      }
+    ]
+  },
+  "turbojet_burner": {
+    "subtitle": "subtitles.aeroengines.afterburner",
+    "sounds": [
+      {
+        "name": "aeroengines:turbojet_burner",
+        "attenuation_distance": 176
+      }
+    ]
+  },
+  "fighter_turbofan_burner": {
+    "subtitle": "subtitles.aeroengines.afterburner",
+    "sounds": [
+      {
+        "name": "aeroengines:fighter_turbofan_burner",
+        "attenuation_distance": 208
+      }
+    ]
+  },
+  "pulsejet_roar": {
+    "subtitle": "subtitles.aeroengines.pulsejet",
+    "sounds": [
+      {
+        "name": "aeroengines:pulsejet_roar",
+        "attenuation_distance": 144
+      }
+    ]
+  },
+  "ramjet_roar": {
+    "subtitle": "subtitles.aeroengines.jet",
+    "sounds": [
+      {
+        "name": "aeroengines:ramjet_roar",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "solid_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:solid_rocket_roar",
+        "attenuation_distance": 112
+      }
+    ]
+  },
+  "small_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:small_rocket_roar",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "large_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:large_rocket_roar",
+        "attenuation_distance": 176
+      }
+    ]
+  },
+  "heavy_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:heavy_rocket_roar",
+        "attenuation_distance": 256
+      }
+    ]
+  },
+  "hydrogen_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:hydrogen_rocket_roar",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "large_hydrogen_rocket_roar": {
+    "subtitle": "subtitles.aeroengines.rocket",
+    "sounds": [
+      {
+        "name": "aeroengines:large_hydrogen_rocket_roar",
+        "attenuation_distance": 208
+      }
+    ]
+  },
+  "ion_hum": {
+    "subtitle": "subtitles.aeroengines.ion",
+    "sounds": [
+      {
+        "name": "aeroengines:ion_hum",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "starter_electric": {
+    "subtitle": "subtitles.aeroengines.starter",
+    "sounds": [
+      {
+        "name": "aeroengines:starter_electric",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "starter_inertia": {
+    "subtitle": "subtitles.aeroengines.starter",
+    "sounds": [
+      {
+        "name": "aeroengines:starter_inertia",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "starter_air": {
+    "subtitle": "subtitles.aeroengines.starter",
+    "sounds": [
+      {
+        "name": "aeroengines:starter_air",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "starter_pneumatic": {
+    "subtitle": "subtitles.aeroengines.starter",
+    "sounds": [
+      {
+        "name": "aeroengines:starter_pneumatic",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "starter_hand": {
+    "subtitle": "subtitles.aeroengines.starter",
+    "sounds": [
+      {
+        "name": "aeroengines:starter_hand",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "contactor": {
+    "subtitle": "subtitles.aeroengines.contactor",
+    "sounds": [
+      {
+        "name": "aeroengines:contactor",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "ignition_turbine": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:ignition_turbine",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ignition_burner": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:ignition_burner",
+        "attenuation_distance": 80
+      }
+    ]
+  },
+  "ignition_rocket": {
+    "subtitle": "subtitles.aeroengines.ignition",
+    "sounds": [
+      {
+        "name": "aeroengines:ignition_rocket",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "afterburner": {
+    "subtitle": "subtitles.aeroengines.afterburner",
+    "sounds": [
+      {
+        "name": "aeroengines:afterburner",
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "backfire_1": {
+    "subtitle": "subtitles.aeroengines.backfire",
+    "sounds": [
+      {
+        "name": "aeroengines:backfire_1",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "misfire_1": {
+    "subtitle": "subtitles.aeroengines.misfire",
+    "sounds": [
+      {
+        "name": "aeroengines:misfire_1",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "backfire_2": {
+    "subtitle": "subtitles.aeroengines.backfire",
+    "sounds": [
+      {
+        "name": "aeroengines:backfire_2",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "misfire_2": {
+    "subtitle": "subtitles.aeroengines.misfire",
+    "sounds": [
+      {
+        "name": "aeroengines:misfire_2",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "backfire_3": {
+    "subtitle": "subtitles.aeroengines.backfire",
+    "sounds": [
+      {
+        "name": "aeroengines:backfire_3",
+        "attenuation_distance": 72
+      }
+    ]
+  },
+  "misfire_3": {
+    "subtitle": "subtitles.aeroengines.misfire",
+    "sounds": [
+      {
+        "name": "aeroengines:misfire_3",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "flameout": {
+    "subtitle": "subtitles.aeroengines.flameout",
+    "sounds": [
+      {
+        "name": "aeroengines:flameout",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "failure": {
+    "subtitle": "subtitles.aeroengines.failure",
+    "sounds": [
+      {
+        "name": "aeroengines:failure",
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "surge_1": {
+    "subtitle": "subtitles.aeroengines.surge",
+    "sounds": [
+      {
+        "name": "aeroengines:surge_1",
+        "attenuation_distance": 144
+      }
+    ]
+  },
+  "surge_2": {
+    "subtitle": "subtitles.aeroengines.surge",
+    "sounds": [
+      {
+        "name": "aeroengines:surge_2",
+        "attenuation_distance": 144
+      }
+    ]
+  },
+  "ingestion": {
+    "subtitle": "subtitles.aeroengines.ingestion",
+    "sounds": [
+      {
+        "name": "aeroengines:ingestion",
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "engine_fire": {
+    "subtitle": "subtitles.aeroengines.fire",
+    "sounds": [
+      {
+        "name": "aeroengines:engine_fire",
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "gear_whine_helical": {
+    "subtitle": "subtitles.aeroengines.gearbox",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_whine_helical",
+        "attenuation_distance": 36
+      }
+    ]
+  },
+  "gear_whine_straight": {
+    "subtitle": "subtitles.aeroengines.gearbox",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_whine_straight",
+        "attenuation_distance": 44
+      }
+    ]
+  },
+  "gear_whine_belt": {
+    "subtitle": "subtitles.aeroengines.gearbox",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_whine_belt",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "gear_shift": {
+    "subtitle": "subtitles.aeroengines.gear_shift",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_shift",
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "gear_dog": {
+    "subtitle": "subtitles.aeroengines.gear_shift",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_dog",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "gear_valve": {
+    "subtitle": "subtitles.aeroengines.gear_shift",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_valve",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "gear_grind": {
+    "subtitle": "subtitles.aeroengines.gear_grind",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_grind",
+        "attenuation_distance": 28
+      }
+    ]
+  },
+  "gear_break": {
+    "subtitle": "subtitles.aeroengines.gear_break",
+    "sounds": [
+      {
+        "name": "aeroengines:gear_break",
+        "attenuation_distance": 64
+      }
+    ]
+  }
+}

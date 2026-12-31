@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "aeroengines:block/chamber_muffler" },
+    "axis=z": { "model": "aeroengines:block/chamber_muffler", "x": 90 },
+    "axis=x": { "model": "aeroengines:block/chamber_muffler", "x": 90, "y": 90 }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "aeroengines:block/obj/alu"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": { "layer0": "aeroengines:item/icon/automatic_gearbox" }
+    }
+  },
+  "base": {
+    "loader": "neoforge:composite",
+    "children": {
+      "body": { "parent": "aeroengines:block/automatic_gearbox" },
+      "rotor": { "parent": "aeroengines:block/automatic_gearbox_rotor" }
+    },
+    "item_render_order": [ "body", "rotor" ],
+    "textures": {
+      "particle": "aeroengines:block/obj/alu"
+    },
+    "display": {
+      "ground": { "rotation": [0, 0, 0], "translation": [-0.017, 3.252, -0.000], "scale": [0.500, 0.500, 0.500] },
+      "fixed": { "rotation": [0, 90, 0], "translation": [-0.000, 0.650, 0.043], "scale": [1.289, 1.289, 1.289] },
+      "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [-0.009, 2.543, 0.197], "scale": [0.400, 0.400, 0.400] },
+      "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [-0.009, 2.543, 0.197], "scale": [0.400, 0.400, 0.400] },
+      "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [-0.009, 0.202, 0.009], "scale": [0.400, 0.400, 0.400] },
+      "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [0.009, 0.202, -0.009], "scale": [0.400, 0.400, 0.400] }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:jet_nozzle",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "S6S",
+    "6 6",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:jet_nozzle",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

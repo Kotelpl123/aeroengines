@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": {
+      "item": "create:fluid_pipe"
+    },
+    "H": {
+      "item": "aeroengines:combustion_chamber"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "f": {
+      "item": "minecraft:flint_and_steel"
+    }
+  },
+  "pattern": [
+    "SFS",
+    " H ",
+    "SfS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:gas_generator"
+  }
+}

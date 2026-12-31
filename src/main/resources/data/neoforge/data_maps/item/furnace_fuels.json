@@ -1,0 +1,7 @@
+{
+  "values": {
+    "aeroengines:used_oil_canister": {
+      "burn_time": 6400
+    }
+  }
+}

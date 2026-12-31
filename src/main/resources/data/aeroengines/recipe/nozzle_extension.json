@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    }
+  },
+  "pattern": [
+    "2 2",
+    "5 5",
+    "2 2"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:nozzle_extension"
+  }
+}

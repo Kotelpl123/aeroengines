@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "S2S",
+    "2 2",
+    "2 2"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:chevron_nozzle"
+  }
+}

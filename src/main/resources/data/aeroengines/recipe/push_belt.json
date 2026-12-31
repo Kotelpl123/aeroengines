@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "L": {
+      "item": "minecraft:chain"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nLn",
+    "L L",
+    "nLn"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:push_belt"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "tag": "minecraft:coals"
+    },
+    "g": {
+      "item": "minecraft:gunpowder"
+    },
+    "s": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "pattern": [
+    "gcg",
+    "gsg",
+    "gcg"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:propellant_grain"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:assembly_table",
+  "properties": {
+    "sable:mass": 0.09,
+    "sable:volume": 0.2
+  }
+}

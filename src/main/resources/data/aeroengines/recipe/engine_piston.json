@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:plates/iron"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "III",
+    " i ",
+    " i "
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:engine_piston"
+  }
+}

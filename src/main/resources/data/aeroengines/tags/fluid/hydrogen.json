@@ -1,0 +1,14 @@
+{
+  "values": [
+    "aeroengines:liquid_hydrogen",
+    "aeroengines:flowing_liquid_hydrogen",
+    {
+      "id": "#c:liquid_hydrogen",
+      "required": false
+    },
+    {
+      "id": "#c:hydrogen",
+      "required": false
+    }
+  ]
+}

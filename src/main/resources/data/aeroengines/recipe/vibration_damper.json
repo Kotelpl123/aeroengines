@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "l": {
+      "tag": "c:slime_balls"
+    }
+  },
+  "pattern": [
+    "SlS",
+    "lSl",
+    "SlS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:vibration_damper"
+  }
+}

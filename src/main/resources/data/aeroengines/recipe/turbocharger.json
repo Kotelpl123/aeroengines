@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "T": {
+      "item": "aeroengines:turbine_disc"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "m": {
+      "item": "create:propeller"
+    }
+  },
+  "pattern": [
+    "3T3",
+    " X ",
+    "1m1"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbocharger"
+  }
+}

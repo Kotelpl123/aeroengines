@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cowl_panel",
+  "key": {
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "555",
+    "A A"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:cowl_panel",
+    "components": {
+      "aeroengines:material": "carbon"
+    }
+  }
+}

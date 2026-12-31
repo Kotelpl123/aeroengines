@@ -1,0 +1,81 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "body"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_casing"
+      }
+    },
+    {
+      "parts": [
+        "coil"
+      ],
+      "ingredient": {
+        "item": "aeroengines:stator_coil"
+      },
+      "places": 12,
+      "fastener": "screw",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "channel"
+      ],
+      "ingredient": {
+        "item": "aeroengines:discharge_channel"
+      },
+      "places": 3,
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "cathode"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cathode"
+      },
+      "fastener": "screw",
+      "fasteners": 2
+    },
+    {
+      "parts": [
+        "controller"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_computer"
+      },
+      "each": 2,
+      "fastener": "screw",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "each": 2,
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 8
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:ion_engine"
+  }
+}

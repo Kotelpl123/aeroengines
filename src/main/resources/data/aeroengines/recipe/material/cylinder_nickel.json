@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cylinder",
+  "key": {
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "p": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "3A3",
+    "3p3",
+    "3A3"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:cylinder",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

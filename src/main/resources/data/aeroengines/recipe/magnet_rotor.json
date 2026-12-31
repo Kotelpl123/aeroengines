@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "RiR",
+    "iXi",
+    "RiR"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:magnet_rotor"
+  }
+}

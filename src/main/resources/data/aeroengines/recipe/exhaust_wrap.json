@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "d": {
+      "tag": "c:strings"
+    },
+    "h": {
+      "tag": "c:glass_panes"
+    }
+  },
+  "pattern": [
+    "dhd",
+    "hdh",
+    "dhd"
+  ],
+  "result": {
+    "count": 8,
+    "id": "aeroengines:exhaust_wrap"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:turbine_disc",
+  "key": {
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "B3B",
+    "3X3",
+    "B3B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbine_disc",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

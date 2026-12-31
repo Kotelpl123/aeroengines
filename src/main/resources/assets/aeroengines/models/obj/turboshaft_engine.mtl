@@ -1,0 +1,55 @@
+newmtl magnesium
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/magnesium
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl alu_smooth
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu_smooth
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl inconel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/inconel
+
+newmtl exhaust
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/exhaust
+
+newmtl harness
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/harness
+
+newmtl burnt
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/burnt
+
+newmtl electronics
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/electronics
+
+newmtl hose
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/hose
+
+newmtl data_plate
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/data_plate

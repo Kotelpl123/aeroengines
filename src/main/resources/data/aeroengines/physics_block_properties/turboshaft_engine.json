@@ -1,0 +1,638 @@
+{
+  "selector": "aeroengines:turboshaft_engine",
+  "properties": {
+    "sable:mass": 0.152,
+    "sable:volume": 0.09527,
+    "sable:inertia": [
+      0.01953,
+      0.01953,
+      0.00438
+    ]
+  },
+  "overrides": {
+    "facing=north,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.01172,
+        0.01172,
+        0.00263
+      ]
+    },
+    "facing=north,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.01269,
+        0.01269,
+        0.00285
+      ]
+    },
+    "facing=north,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.01367,
+        0.01367,
+        0.00306
+      ]
+    },
+    "facing=north,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.01465,
+        0.01465,
+        0.00328
+      ]
+    },
+    "facing=north,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.01562,
+        0.01562,
+        0.0035
+      ]
+    },
+    "facing=north,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.0166,
+        0.0166,
+        0.00372
+      ]
+    },
+    "facing=north,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.01758,
+        0.01758,
+        0.00394
+      ]
+    },
+    "facing=north,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.01855,
+        0.01855,
+        0.00416
+      ]
+    },
+    "facing=north,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.01953,
+        0.01953,
+        0.00438
+      ]
+    },
+    "facing=north,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0205,
+        0.0205,
+        0.0046
+      ]
+    },
+    "facing=north,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.02148,
+        0.02148,
+        0.00482
+      ]
+    },
+    "facing=north,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.02246,
+        0.02246,
+        0.00503
+      ]
+    },
+    "facing=north,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.02343,
+        0.02343,
+        0.00525
+      ]
+    },
+    "facing=south,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.01172,
+        0.01172,
+        0.00263
+      ]
+    },
+    "facing=south,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.01269,
+        0.01269,
+        0.00285
+      ]
+    },
+    "facing=south,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.01367,
+        0.01367,
+        0.00306
+      ]
+    },
+    "facing=south,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.01465,
+        0.01465,
+        0.00328
+      ]
+    },
+    "facing=south,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.01562,
+        0.01562,
+        0.0035
+      ]
+    },
+    "facing=south,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.0166,
+        0.0166,
+        0.00372
+      ]
+    },
+    "facing=south,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.01758,
+        0.01758,
+        0.00394
+      ]
+    },
+    "facing=south,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.01855,
+        0.01855,
+        0.00416
+      ]
+    },
+    "facing=south,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.01953,
+        0.01953,
+        0.00438
+      ]
+    },
+    "facing=south,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0205,
+        0.0205,
+        0.0046
+      ]
+    },
+    "facing=south,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.02148,
+        0.02148,
+        0.00482
+      ]
+    },
+    "facing=south,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.02246,
+        0.02246,
+        0.00503
+      ]
+    },
+    "facing=south,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.02343,
+        0.02343,
+        0.00525
+      ]
+    },
+    "facing=east,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.00263,
+        0.01172,
+        0.01172
+      ]
+    },
+    "facing=east,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.00285,
+        0.01269,
+        0.01269
+      ]
+    },
+    "facing=east,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.00306,
+        0.01367,
+        0.01367
+      ]
+    },
+    "facing=east,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.00328,
+        0.01465,
+        0.01465
+      ]
+    },
+    "facing=east,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.0035,
+        0.01562,
+        0.01562
+      ]
+    },
+    "facing=east,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.00372,
+        0.0166,
+        0.0166
+      ]
+    },
+    "facing=east,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.00394,
+        0.01758,
+        0.01758
+      ]
+    },
+    "facing=east,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.00416,
+        0.01855,
+        0.01855
+      ]
+    },
+    "facing=east,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.00438,
+        0.01953,
+        0.01953
+      ]
+    },
+    "facing=east,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0046,
+        0.0205,
+        0.0205
+      ]
+    },
+    "facing=east,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.00482,
+        0.02148,
+        0.02148
+      ]
+    },
+    "facing=east,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.00503,
+        0.02246,
+        0.02246
+      ]
+    },
+    "facing=east,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.00525,
+        0.02343,
+        0.02343
+      ]
+    },
+    "facing=west,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.00263,
+        0.01172,
+        0.01172
+      ]
+    },
+    "facing=west,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.00285,
+        0.01269,
+        0.01269
+      ]
+    },
+    "facing=west,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.00306,
+        0.01367,
+        0.01367
+      ]
+    },
+    "facing=west,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.00328,
+        0.01465,
+        0.01465
+      ]
+    },
+    "facing=west,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.0035,
+        0.01562,
+        0.01562
+      ]
+    },
+    "facing=west,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.00372,
+        0.0166,
+        0.0166
+      ]
+    },
+    "facing=west,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.00394,
+        0.01758,
+        0.01758
+      ]
+    },
+    "facing=west,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.00416,
+        0.01855,
+        0.01855
+      ]
+    },
+    "facing=west,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.00438,
+        0.01953,
+        0.01953
+      ]
+    },
+    "facing=west,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0046,
+        0.0205,
+        0.0205
+      ]
+    },
+    "facing=west,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.00482,
+        0.02148,
+        0.02148
+      ]
+    },
+    "facing=west,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.00503,
+        0.02246,
+        0.02246
+      ]
+    },
+    "facing=west,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.00525,
+        0.02343,
+        0.02343
+      ]
+    },
+    "facing=up,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.01172,
+        0.00263,
+        0.01172
+      ]
+    },
+    "facing=up,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.01269,
+        0.00285,
+        0.01269
+      ]
+    },
+    "facing=up,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.01367,
+        0.00306,
+        0.01367
+      ]
+    },
+    "facing=up,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.01465,
+        0.00328,
+        0.01465
+      ]
+    },
+    "facing=up,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.01562,
+        0.0035,
+        0.01562
+      ]
+    },
+    "facing=up,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.0166,
+        0.00372,
+        0.0166
+      ]
+    },
+    "facing=up,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.01758,
+        0.00394,
+        0.01758
+      ]
+    },
+    "facing=up,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.01855,
+        0.00416,
+        0.01855
+      ]
+    },
+    "facing=up,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.01953,
+        0.00438,
+        0.01953
+      ]
+    },
+    "facing=up,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0205,
+        0.0046,
+        0.0205
+      ]
+    },
+    "facing=up,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.02148,
+        0.00482,
+        0.02148
+      ]
+    },
+    "facing=up,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.02246,
+        0.00503,
+        0.02246
+      ]
+    },
+    "facing=up,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.02343,
+        0.00525,
+        0.02343
+      ]
+    },
+    "facing=down,weight=0": {
+      "sable:mass": 0.0912,
+      "sable:inertia": [
+        0.01172,
+        0.00263,
+        0.01172
+      ]
+    },
+    "facing=down,weight=1": {
+      "sable:mass": 0.0988,
+      "sable:inertia": [
+        0.01269,
+        0.00285,
+        0.01269
+      ]
+    },
+    "facing=down,weight=2": {
+      "sable:mass": 0.1064,
+      "sable:inertia": [
+        0.01367,
+        0.00306,
+        0.01367
+      ]
+    },
+    "facing=down,weight=3": {
+      "sable:mass": 0.114,
+      "sable:inertia": [
+        0.01465,
+        0.00328,
+        0.01465
+      ]
+    },
+    "facing=down,weight=4": {
+      "sable:mass": 0.1216,
+      "sable:inertia": [
+        0.01562,
+        0.0035,
+        0.01562
+      ]
+    },
+    "facing=down,weight=5": {
+      "sable:mass": 0.1292,
+      "sable:inertia": [
+        0.0166,
+        0.00372,
+        0.0166
+      ]
+    },
+    "facing=down,weight=6": {
+      "sable:mass": 0.1368,
+      "sable:inertia": [
+        0.01758,
+        0.00394,
+        0.01758
+      ]
+    },
+    "facing=down,weight=7": {
+      "sable:mass": 0.1444,
+      "sable:inertia": [
+        0.01855,
+        0.00416,
+        0.01855
+      ]
+    },
+    "facing=down,weight=8": {
+      "sable:mass": 0.152,
+      "sable:inertia": [
+        0.01953,
+        0.00438,
+        0.01953
+      ]
+    },
+    "facing=down,weight=9": {
+      "sable:mass": 0.1596,
+      "sable:inertia": [
+        0.0205,
+        0.0046,
+        0.0205
+      ]
+    },
+    "facing=down,weight=10": {
+      "sable:mass": 0.1672,
+      "sable:inertia": [
+        0.02148,
+        0.00482,
+        0.02148
+      ]
+    },
+    "facing=down,weight=11": {
+      "sable:mass": 0.1748,
+      "sable:inertia": [
+        0.02246,
+        0.00503,
+        0.02246
+      ]
+    },
+    "facing=down,weight=12": {
+      "sable:mass": 0.1824,
+      "sable:inertia": [
+        0.02343,
+        0.00525,
+        0.02343
+      ]
+    }
+  }
+}

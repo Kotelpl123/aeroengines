@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:motor_case",
+  "key": {
+    "5": {
+      "item": "aeroengines:carbon_sheet"
+    },
+    "I": {
+      "tag": "c:plates/iron"
+    }
+  },
+  "pattern": [
+    "5I5",
+    "5 5",
+    "5I5"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:motor_case",
+    "components": {
+      "aeroengines:material": "carbon"
+    }
+  }
+}

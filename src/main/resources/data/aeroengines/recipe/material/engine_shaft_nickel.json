@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:engine_shaft",
+  "key": {
+    "9": {
+      "item": "aeroengines:nickel_alloy_ingot"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "X9X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:engine_shaft",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

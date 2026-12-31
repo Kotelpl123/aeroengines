@@ -1,0 +1,14 @@
+{
+  "values": [
+    "aeroengines:avgas",
+    "aeroengines:flowing_avgas",
+    {
+      "id": "#c:gasoline",
+      "required": false
+    },
+    {
+      "id": "#c:avgas",
+      "required": false
+    }
+  ]
+}

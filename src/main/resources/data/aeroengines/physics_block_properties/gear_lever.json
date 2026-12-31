@@ -1,0 +1,7 @@
+{
+  "selector": "aeroengines:gear_lever",
+  "properties": {
+    "sable:mass": 0.004,
+    "sable:volume": 0.05
+  }
+}

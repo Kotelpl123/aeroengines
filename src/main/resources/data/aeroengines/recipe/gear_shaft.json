@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": {
+      "item": "create:shaft"
+    },
+    "i": {
+      "tag": "c:ingots/iron"
+    }
+  },
+  "pattern": [
+    "X",
+    "i",
+    "X"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:gear_shaft"
+  }
+}

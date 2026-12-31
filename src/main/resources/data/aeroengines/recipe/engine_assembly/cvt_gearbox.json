@@ -1,0 +1,187 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "mainshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gear_shaft"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "variator"
+      ],
+      "ingredient": {
+        "item": "aeroengines:variator"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "belt"
+      ],
+      "ingredient": {
+        "item": "aeroengines:push_belt"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "gears"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gear_set"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "planets"
+      ],
+      "ingredient": {
+        "item": "aeroengines:planetary_set"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "gearcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "cover"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 10
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "converter"
+      ],
+      "ingredient": {
+        "item": "aeroengines:torque_converter"
+      },
+      "oil": true
+    },
+    {
+      "parts": [
+        "bell"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "coupling"
+      ],
+      "ingredient": {
+        "item": "aeroengines:shaft_coupling"
+      },
+      "places": 2,
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "valve_body"
+      ],
+      "ingredient": {
+        "item": "aeroengines:valve_body"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "sump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:oil_sump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "cooler"
+      ],
+      "ingredient": {
+        "item": "aeroengines:cooler"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:cvt_gearbox"
+  }
+}

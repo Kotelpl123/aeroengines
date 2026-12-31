@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:jet_nozzle",
+  "key": {
+    "3": {
+      "item": "aeroengines:nickel_alloy_sheet"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    }
+  },
+  "pattern": [
+    "S3S",
+    "3 3",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:jet_nozzle",
+    "components": {
+      "aeroengines:material": "nickel"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "nnn",
+    "n n",
+    "nnn"
+  ],
+  "result": {
+    "count": 8,
+    "id": "aeroengines:piston_ring"
+  }
+}

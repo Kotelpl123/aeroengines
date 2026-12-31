@@ -1,0 +1,83 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "chamber"
+      ],
+      "ingredient": {
+        "item": "aeroengines:combustion_chamber"
+      },
+      "each": 2,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "shutter",
+        "grid"
+      ],
+      "ingredient": {
+        "item": "aeroengines:reed_valve"
+      },
+      "places": 12,
+      "fastener": "screw",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "injector"
+      ],
+      "ingredient": {
+        "item": "aeroengines:fuel_injector"
+      },
+      "each": 3,
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "plug"
+      ],
+      "ingredient": {
+        "item": "aeroengines:spark_plug"
+      },
+      "fastener": "thread",
+      "fasteners": 1
+    },
+    {
+      "parts": [
+        "intake"
+      ],
+      "ingredient": {
+        "item": "aeroengines:air_intake"
+      },
+      "fastener": "bolt",
+      "fasteners": 6
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    },
+    {
+      "parts": [
+        "mount"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_mount"
+      },
+      "fastener": "bolt",
+      "fasteners": 4
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:pulsejet_engine"
+  }
+}

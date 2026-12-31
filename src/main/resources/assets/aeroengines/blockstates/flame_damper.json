@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "aeroengines:block/flame_damper" },
+    "axis=z": { "model": "aeroengines:block/flame_damper", "x": 90 },
+    "axis=x": { "model": "aeroengines:block/flame_damper", "x": 90, "y": 90 }
+  }
+}

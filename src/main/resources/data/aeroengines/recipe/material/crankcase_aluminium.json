@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:crankcase",
+  "key": {
+    "1": {
+      "tag": "c:plates/aluminum"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "1A1",
+    "A A",
+    "1A1"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:crankcase",
+    "components": {
+      "aeroengines:material": "aluminium"
+    }
+  }
+}

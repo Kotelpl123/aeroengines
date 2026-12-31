@@ -1,0 +1,43 @@
+newmtl lip
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/lip
+
+newmtl cowl
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/cowl
+
+newmtl alu_smooth
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu_smooth
+
+newmtl liner
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/liner
+
+newmtl white
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/white
+
+newmtl alu
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/alu
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore
+
+newmtl steel
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel
+
+newmtl core_cowl
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/core_cowl
+
+newmtl exhaust
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/exhaust
+
+newmtl burnt
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/burnt

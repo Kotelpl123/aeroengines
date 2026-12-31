@@ -1,0 +1,24 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "aeroengines:block/obj/white"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": { "layer0": "aeroengines:item/icon/aviation_battery" }
+    }
+  },
+  "base": {
+    "parent": "aeroengines:block/aviation_battery",
+    "display": {
+      "ground": { "rotation": [0, 0, 0], "translation": [-0.000, 4.312, 0.024], "scale": [0.500, 0.500, 0.500] },
+      "fixed": { "rotation": [0, 90, 0], "translation": [0.045, 2.439, 0.000], "scale": [0.930, 0.930, 0.930] },
+      "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [0.014, 2.758, 1.017], "scale": [0.400, 0.400, 0.400] },
+      "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [0.014, 2.758, 1.017], "scale": [0.400, 0.400, 0.400] },
+      "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [0.014, 1.050, 0.014], "scale": [0.400, 0.400, 0.400] },
+      "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [-0.014, 1.050, -0.014], "scale": [0.400, 0.400, 0.400] }
+    }
+  }
+}

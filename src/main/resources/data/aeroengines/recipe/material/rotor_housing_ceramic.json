@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:rotor_housing",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    }
+  },
+  "pattern": [
+    "A6A",
+    "6 6",
+    "A6A"
+  ],
+  "result": {
+    "count": 3,
+    "id": "aeroengines:rotor_housing",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

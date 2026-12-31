@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "axis=x,heat=0": { "model": "aeroengines:block/exhaust_heater" },
+    "axis=z,heat=0": { "model": "aeroengines:block/exhaust_heater", "y": 90 },
+    "axis=x,heat=1": { "model": "aeroengines:block/exhaust_heater" },
+    "axis=z,heat=1": { "model": "aeroengines:block/exhaust_heater", "y": 90 },
+    "axis=x,heat=2": { "model": "aeroengines:block/exhaust_heater" },
+    "axis=z,heat=2": { "model": "aeroengines:block/exhaust_heater", "y": 90 },
+    "axis=x,heat=3": { "model": "aeroengines:block/exhaust_heater" },
+    "axis=z,heat=3": { "model": "aeroengines:block/exhaust_heater", "y": 90 }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "loader": "neoforge:separate_transforms",
+  "gui_light": "front",
+  "textures": {
+    "particle": "aeroengines:block/obj/inconel"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+      "textures": { "layer0": "aeroengines:item/icon/large_rocket_engine" }
+    }
+  },
+  "base": {
+    "parent": "aeroengines:block/large_rocket_engine",
+    "display": {
+      "ground": { "rotation": [0, 0, 0], "translation": [-0.089, 3.000, -3.145], "scale": [0.207, 0.207, 0.207] },
+      "fixed": { "rotation": [0, 90, 0], "translation": [-4.979, 0.000, 0.141], "scale": [0.328, 0.328, 0.328] },
+      "thirdperson_righthand": { "rotation": [75, 45, 0], "translation": [-2.363, 4.657, -0.578], "scale": [0.214, 0.214, 0.214] },
+      "thirdperson_lefthand": { "rotation": [75, 45, 0], "translation": [-2.363, 4.657, -0.578], "scale": [0.214, 0.214, 0.214] },
+      "firstperson_righthand": { "rotation": [0, 45, 0], "translation": [-2.287, 0.000, -2.161], "scale": [0.207, 0.207, 0.207] },
+      "firstperson_lefthand": { "rotation": [0, 225, 0], "translation": [2.287, 0.000, 2.161], "scale": [0.207, 0.207, 0.207] }
+    }
+  }
+}

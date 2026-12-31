@@ -1,0 +1,8 @@
+{
+  "values": [
+    "aeroengines:avgas_bucket",
+    "aeroengines:jet_fuel_bucket",
+    "aeroengines:liquid_oxygen_bucket",
+    "aeroengines:liquid_hydrogen_bucket"
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "type": "aeroengines:engine_assembly",
+  "steps": [
+    {
+      "parts": [
+        "mainshaft"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gear_shaft"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "planets"
+      ],
+      "ingredient": {
+        "item": "aeroengines:planetary_set"
+      },
+      "places": 2,
+      "oil": true
+    },
+    {
+      "parts": [
+        "gearcase"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 12
+    },
+    {
+      "parts": [
+        "cover"
+      ],
+      "ingredient": {
+        "item": "aeroengines:gearbox_case"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 12
+    },
+    {
+      "parts": [
+        "front_bearing"
+      ],
+      "ingredient": {
+        "item": "aeroengines:bearing"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "stud",
+      "fasteners": 8
+    },
+    {
+      "parts": [
+        "coupling"
+      ],
+      "ingredient": {
+        "item": "aeroengines:shaft_coupling"
+      },
+      "places": 2,
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "governor"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "fastener": "stud",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "oil_pump"
+      ],
+      "ingredient": {
+        "item": "aeroengines:engine_pump"
+      },
+      "before": [
+        {
+          "item": "aeroengines:gasket"
+        }
+      ],
+      "oil": true,
+      "fastener": "bolt",
+      "fasteners": 4
+    },
+    {
+      "parts": [
+        "piping"
+      ],
+      "ingredient": {
+        "item": "aeroengines:pipe_set"
+      },
+      "fastener": "screw",
+      "fasteners": 3
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:planetary_gearbox"
+  }
+}

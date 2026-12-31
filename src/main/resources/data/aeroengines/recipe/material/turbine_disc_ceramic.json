@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:turbine_disc",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "X": {
+      "item": "create:shaft"
+    }
+  },
+  "pattern": [
+    "B6B",
+    "6X6",
+    "B6B"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:turbine_disc",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

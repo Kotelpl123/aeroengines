@@ -1,0 +1,19 @@
+newmtl paint_grey
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/paint_grey
+
+newmtl engine_black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/engine_black
+
+newmtl black
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/black
+
+newmtl steel_light
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/steel_light
+
+newmtl bore
+Kd 1.0 1.0 1.0
+map_Kd aeroengines:block/obj/bore

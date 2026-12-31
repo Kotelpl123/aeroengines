@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:cylinder",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "A": {
+      "item": "create:andesite_alloy"
+    },
+    "p": {
+      "item": "minecraft:piston"
+    }
+  },
+  "pattern": [
+    "6A6",
+    "6p6",
+    "6A6"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:cylinder",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

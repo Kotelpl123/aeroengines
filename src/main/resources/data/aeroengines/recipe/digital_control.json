@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "create:electron_tube"
+    },
+    "J": {
+      "item": "aeroengines:engine_computer"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "EPE",
+    "RJR",
+    "EPE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:digital_control"
+  }
+}

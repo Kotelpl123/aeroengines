@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:clutch_disc",
+  "key": {
+    "6": {
+      "item": "aeroengines:ceramic_sheet"
+    },
+    "X": {
+      "item": "create:shaft"
+    },
+    "n": {
+      "tag": "c:nuggets/iron"
+    }
+  },
+  "pattern": [
+    "6n6",
+    "nXn",
+    "6n6"
+  ],
+  "result": {
+    "count": 2,
+    "id": "aeroengines:clutch_disc",
+    "components": {
+      "aeroengines:material": "ceramic"
+    }
+  }
+}

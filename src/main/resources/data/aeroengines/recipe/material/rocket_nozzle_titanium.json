@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "aeroengines:rocket_nozzle",
+  "key": {
+    "2": {
+      "tag": "c:plates/titanium"
+    },
+    "O": {
+      "tag": "c:plates/copper"
+    }
+  },
+  "pattern": [
+    " O ",
+    "O2O",
+    "2 2"
+  ],
+  "result": {
+    "count": 1,
+    "id": "aeroengines:rocket_nozzle",
+    "components": {
+      "aeroengines:material": "titanium"
+    }
+  }
+}
